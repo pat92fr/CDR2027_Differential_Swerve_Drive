@@ -4,7 +4,7 @@
 
 [![Watch the 10-second film showing the assembled module, its 22 printed pieces, the differential in motion and three robot layouts](docs/interactive/media/preview.jpg)](https://pat92fr.github.io/CDR2027_Differential_Swerve_Drive/docs/interactive/index.html#film)
 
-**[Watch on YouTube](https://youtube.com/shorts/lIf1Bk99o6s?feature=share)** · [Video with sound · MP4](https://pat92fr.github.io/CDR2027_Differential_Swerve_Drive/docs/interactive/media/differential-swerve.mp4)
+**[Watch on YouTube](https://www.youtube.com/shorts/lIf1Bk99o6s)** · [Video with sound · MP4](https://pat92fr.github.io/CDR2027_Differential_Swerve_Drive/docs/interactive/media/differential-swerve.mp4)
 
 **[Open the interactive guide](https://pat92fr.github.io/CDR2027_Differential_Swerve_Drive/)** · [Explore in 3D](https://pat92fr.github.io/CDR2027_Differential_Swerve_Drive/docs/interactive/index.html#module-3d) · [Try the simulator](https://pat92fr.github.io/CDR2027_Differential_Swerve_Drive/docs/interactive/index.html#motion) · [38 workshop photos](https://pat92fr.github.io/CDR2027_Differential_Swerve_Drive/docs/interactive/index.html#photos)
 
