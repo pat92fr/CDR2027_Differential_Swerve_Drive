@@ -1,0 +1,237 @@
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; style-src 'unsafe-inline'; base-uri 'none'"><title>Overview · 64/16 Swerve Module · Mars Attacks!</title><meta property="og:title" content="Overview · 64/16 Swerve Module · Mars Attacks!"><meta property="og:type" content="article"><meta property="og:locale" content="en_GB"><meta property="og:url" content="https://pat92fr.github.io/CDR2027_Differential_Swerve_Drive/docs/interactive/reference/readme.html"><meta property="og:image" content="https://pat92fr.github.io/CDR2027_Differential_Swerve_Drive/docs/interactive/rm-next/render-module-overview.jpg"><meta property="og:description" content="Design reference for the 64/16 differential swerve module from Mars Attacks!"><style>*{box-sizing:border-box}html{scroll-padding-top:18px}body{margin:0;color:#142936;background:#fafbf9;font:17px/1.6 "Segoe UI",Arial,sans-serif;overflow-wrap:anywhere}.wrap{max-width:1020px;width:92%;margin:auto}header{background:#102637;color:white}header .wrap,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:16px 0}header a,.back:hover{color:white}header span{font:16px Arial,sans-serif}a{color:#006969;text-decoration-thickness:1px;text-underline-offset:.2em}a:hover{color:#994113}a:focus-visible,[tabindex]:focus-visible{outline:3px solid #d97434;outline-offset:3px}nav{display:flex;gap:4px;flex-wrap:wrap;padding:14px 0}nav a{font-size:15px;text-decoration:none;padding:6px 12px;border-radius:6px;font-weight:600}nav a[aria-current],nav a:hover{background:#deedea;color:#064e51}.eyebrow{font:700 .75rem/1.5 "Segoe UI",Arial,sans-serif;color:#096967;letter-spacing:.1em;text-transform:uppercase;padding-top:1.75rem}h1,h2,h3{letter-spacing:-.03em;line-height:1.13;text-wrap:balance}h1{font-size:clamp(2rem,4vw,3rem);margin:.6rem 0 1.5rem}h2{font-size:clamp(1.6rem,3vw,2rem);margin:2.4rem 0 1.25rem;border-top:1px solid #b9d1cf;padding-top:1.6rem}h3{margin-top:1.5rem;font-size:1.35rem}.anchor{display:block;position:relative;top:2rem}p,ol,ul{max-width:82ch}li+li{margin-top:.45rem}ul,ol{padding-left:1.4em}img{max-width:100%;height:auto;vertical-align:middle;border-radius:6px}p:has(img){max-width:none}p>a>img{max-height:540px;object-fit:contain;display:block;margin:auto}pre,code{font: .92em/1.55 Consolas,monospace;background:#e8f1ef;border-radius:4px;white-space:pre-wrap;overflow-wrap:anywhere}pre{padding:1em}.terms{font-size:.875rem;background:#fff;border:1px solid #d3dddb}blockquote{margin:1em 0;padding:.1em 1.3em;background:#ecf4f3;border-left:3px solid #10827e}.scroll{overflow-x:auto;border:1px solid #cfdddb;border-radius:10px;background:white}table{border-collapse:collapse;line-height:1.45;width:100%;font-size:16px}th,td{text-align:left;padding:.8em;border-bottom:1px solid #dce5e2;vertical-align:top;overflow-wrap:normal}th{background:#e5efee;color:#124849}tbody tr:last-child td{border-bottom:0}td img{min-width:105px}.pictures table{table-layout:fixed}.pictures img{width:100%;min-width:0;max-height:350px;object-fit:contain}.pictures td,.pictures th{padding:.55rem;overflow-wrap:anywhere}footer{margin-top:3rem!important;border-top:1px solid #cad6d5;font-size:15px}@media(max-width:720px){body{font-size:16px}nav a{padding:5px 7px;font-size:14px}.eyebrow{padding-top:.7rem}.pictures td,.pictures th{font-size:14px;padding:.4rem .24rem}td,th{padding:.55rem;font-size:14px}td{min-width:95px}.pictures td{min-width:0}header .wrap{padding:10px 0}.terms{font-size:13px}}@media print{body{font-size:11pt}nav,header,footer{display:none!important}.scroll{overflow:visible}tr,img{break-inside:avoid}h2,h3{break-after:avoid}}
+</style></head><body id="top"><header><div class="wrap"><a class="back" href="../index.html">← Design reference</a><span>Mars Attacks!</span></div></header><nav class="wrap" aria-label="Documentation"><a href="readme.html" aria-current="page">Overview</a><a href="kinematics.html">Kinematics</a><a href="parts.html">Parts</a><a href="casting.html">Casting</a><a href="assembly.html">Assembly</a><a href="cad.html">CAD files</a><a href="rights.html">Credits and terms</a></nav><main class="wrap"><div class="eyebrow">64/16 Swerve Module &nbsp; / &nbsp; Overview</div><span class="anchor" id="differential-swerve-module"></span><h1 id="6416-differential-swerve-module">64/16 differential swerve module</h1>
+<p><strong><a href="https://pat92fr.github.io/CDR2027_Differential_Swerve_Drive/">Open the interactive guide</a></strong> · <a href="../index.html#motion">Try the 3D simulator</a></p>
+<p>Two fixed motors drive and steer one wheel. This <strong>design reference</strong> shows how the differential, fork and cast polyurethane tread work together so that other teams can study the design and adapt it.</p>
+<p><strong>Mars Attacks!</strong> takes part in the French Robotics Cup (<em>Coupe de France de Robotique</em>).</p>
+<p><strong>Module design</strong> by Pat92fr and Mike 118 · <strong>Wheel design</strong> by Pat92fr</p>
+<p><a href="#how-it-works">How it works</a> · <a href="#integration-examples">Integration examples</a> · <a href="#key-figures">Key figures</a> · <a href="#workshop-photos">Workshop photos</a> · <a href="../../../cad/Module-Swerve-64-16.step">Module STEP</a> · <a href="#start-here">Open offline</a></p>
+<p><a href="../index.html#module-3d"><img decoding="async" loading="lazy" src="../rm-next/render-module-overview.jpg" alt="Mars Attacks! 64/16 differential swerve module with two fixed motors above the red crown gears, shown in a CAD render"></a></p>
+<p><strong>Field tested. Endurance test ongoing.</strong></p>
+<h2 id="project-status">Project status</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="Reference table"><table>
+<thead>
+<tr>
+<th>Built</th>
+<th>Tested</th>
+<th>Endurance</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>64/16 module with its cast wheel</td>
+<td>Driven under power on a robot</td>
+<td>Endurance testing is ongoing.</td>
+</tr>
+</tbody></table></div>
+<h2 id="why-a-differential-swerve">Why a differential swerve?</h2>
+<p><strong>What is a differential swerve module?</strong>
+A swerve module is a wheel that can both roll and point in any direction. In a <em>differential</em> swerve, two fixed motors share both jobs through a differential. Turn the two outputs at equal speeds in opposite directions and the wheel rolls. Turn them the same way and the wheel steers. Any other combination does both at once.</p>
+<p><strong>Compared with a classic differential base</strong> (two fixed wheels), a robot on swerve modules can move in any direction without turning its body first. It can drive sideways, or rotate while it travels.</p>
+<p><strong>Compared with a holonomic base on omni or mecanum wheels</strong>, each module keeps a plain wheel with a continuous tread. That gives more grip, less slip and cleaner odometry. The tread also rolls smoothly, with none of the vibration that rollers produce.</p>
+<p><strong>Compared with a conventional swerve</strong> (one drive motor, one steering motor), both motors stay fixed to the chassis and both contribute to traction. No cable has to follow the steering, so the wheel can turn without limit.</p>
+<p><strong>The price</strong> is more mechanical parts and a more demanding control loop: the two motors must be coordinated at all times.</p>
+<h2 id="how-it-works">How it works</h2>
+<p>Each gearbox drives a 21-tooth pinion. The <strong>64/16</strong> refers to the 64 teeth on each crown gear and the 16 teeth on each bevel pinion. The average speed of the crown gears turns the fork. Their speed difference turns the wheel through a pinned bevel pinion and a square aluminium tube.</p>
+<p>The two gearbox outputs are labelled <strong>H</strong> for the upper crown gear (French <em>haut</em>) and <strong>B</strong> for the lower one (<em>bas</em>). Try the <a href="kinematics.html#try-three-input-pairs">three worked examples</a> or <a href="../index.html#module-3d">explore the module in 3D</a>.</p>
+<h2 id="integration-examples">Integration examples</h2>
+<p>Duo, Triangle and Square are illustrative CAD examples drawn for this guide. Each open MakerBeam frame shows two traction motors per module. The layouts omit the battery, control electronics and game mechanisms.</p>
+<div class="scroll pictures"><table>
+<thead>
+<tr>
+<th><a href="../examples/duo.html">Duo · Explore in 3D</a></th>
+<th><a href="../examples/triangle.html">Triangle · Explore in 3D</a></th>
+<th><a href="../examples/square.html">Square · Explore in 3D</a></th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="../examples/renders/duo.jpg"><img decoding="async" loading="lazy" src="../examples/renders/duo.jpg" alt="Duo with two back-to-back modules and four ball castor arms"></a></td>
+<td><a href="../examples/renders/triangle.jpg"><img decoding="async" loading="lazy" src="../examples/renders/triangle.jpg" alt="Triangle with three modules on a star-shaped frame"></a></td>
+<td><a href="../examples/renders/square.jpg"><img decoding="async" loading="lazy" src="../examples/renders/square.jpg" alt="Square with four modules beneath a square top frame"></a></td>
+</tr>
+<tr>
+<td><strong>Two modules</strong> sit back to back on a 230 × 80 mm frame. The four ball castors sit 0.5 mm above the floor, so the frame can tip slightly before they steady it.</td>
+<td><strong>Three modules</strong> sit 120° apart on the rectangular arms of a three-pointed star. The base stands on its three wheels without castors.</td>
+<td><strong>Four modules</strong> form two side-by-side pairs, one at the front and one at the rear. A cross and a square top frame tie the twelve uprights together.</td>
+</tr>
+<tr>
+<td>244 × 204 × 430 mm including castor arms</td>
+<td>260 × 300 × 430 mm</td>
+<td>230 × 230 × 430 mm</td>
+</tr>
+<tr>
+<td>Perimeter ≈875 mm</td>
+<td>Perimeter ≈899 mm</td>
+<td>Perimeter 920 mm</td>
+</tr>
+<tr>
+<td><a href="../examples/renders/duo-detail.jpg"><img decoding="async" loading="lazy" src="../examples/renders/duo-detail.jpg" alt="Duo frame and drive modules in detail"></a></td>
+<td><a href="../examples/renders/triangle-detail.jpg"><img decoding="async" loading="lazy" src="../examples/renders/triangle-detail.jpg" alt="Triangle frame and drive modules in detail"></a></td>
+<td><a href="../examples/renders/square-detail.jpg"><img decoding="async" loading="lazy" src="../examples/renders/square-detail.jpg" alt="Underside of Square with four white treads and red guide rings around the central cross"></a></td>
+</tr>
+</tbody></table></div>
+<p>Select a render for the full-size image. We used <strong>RM Next</strong>, the CAD application in which we modelled these layouts. Colours are illustrative. Dimensions are overall sizes and the perimeters follow the convex outline of each model seen from above in its saved pose.</p>
+<p>Square has four uprights at the front, four at the rear and four shared in the centre. The two 80 mm groups leave 70 mm between them. Each pair of modules shares one 10 mm central extrusion.</p>
+<p>The turquoise cylinder is the beacon support, Ø80 mm on Duo and Triangle and Ø90 mm on Square. Its top sits 430 mm above the floor. <a href="https://www.eurobot.org/wp-content/uploads/2026/10/Eurobot_General_Rules_SR_FR.pdf#page=15">Eurobot 2027 General Rules v1.4, § F.6, p. 14 (PDF p. 15)</a> specify a horizontal top at 430 ± 5 mm with a footprint containing a Ø70 mm disc and fitting inside a 100 mm square. These example layouts have no certification.</p>
+<p>In the <a href="../index.html#integration-examples">interactive guide</a>, choose <strong>Modules</strong> for a close-up or <strong>Underside</strong> to see how the wheels are spaced. You can also open each HTML file directly in <code>docs/interactive/examples/</code>.</p>
+<h2 id="key-figures">Key figures</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="Reference table"><table>
+<thead>
+<tr>
+<th>One 64/16 module</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Drive</td>
+<td>2 × DJI RoboMaster M2006 P36 gearmotors, each with a C610 controller</td>
+</tr>
+<tr>
+<td>Mass including both C610 controllers</td>
+<td>Approximately 500 g</td>
+</tr>
+<tr>
+<td>Overall dimensions in the saved CAD pose</td>
+<td>112.9 × 80 × 88.3 mm</td>
+</tr>
+<tr>
+<td>Unloaded wheel diameter in CAD</td>
+<td>Ø49.625 mm</td>
+</tr>
+<tr>
+<td>Gearbox output speed measured by the team</td>
+<td>450 rpm, used as the simulator limit of ±450 rpm</td>
+</tr>
+<tr>
+<td><a href="https://www.robomaster.com/en-US/products/components/detail/1277">DJI M2006 P36 specifications</a></td>
+<td>36:1 reduction, 500 rpm at no load, 416 rpm at 1 N·m, maximum continuous output torque of 1 N·m</td>
+</tr>
+</tbody></table></div>
+<p>The <a href="kinematics.html#speed-and-torque-limits">calculations</a> use 450 rpm per output for speeds and 1 N·m per output for torques. These are separate operating conditions.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Reference table"><table>
+<thead>
+<tr>
+<th>Quantity</th>
+<th align="right">Theoretical, no losses</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Wheel speed relative to gearbox output in pure rolling</td>
+<td align="right">21/16 (× 1.3125)</td>
+</tr>
+<tr>
+<td>Maximum wheel speed</td>
+<td align="right">590.6 rpm</td>
+</tr>
+<tr>
+<td>Maximum travel speed at the unloaded diameter</td>
+<td align="right">1.53 m/s</td>
+</tr>
+<tr>
+<td>Maximum steering speed</td>
+<td align="right">147.7 rpm or 886°/s</td>
+</tr>
+<tr>
+<td>Wheel torque in pure rolling</td>
+<td align="right">1.52 N·m</td>
+</tr>
+<tr>
+<td>Tractive force per module</td>
+<td align="right">61 N</td>
+</tr>
+<tr>
+<td>Steering torque in pure steering</td>
+<td align="right">6.1 N·m</td>
+</tr>
+</tbody></table></div>
+<p>At maximum travel speed there is no speed margin left for steering. The traction figure is an upper bound because grip and the load on the wheel limit the usable force. Use the <a href="assembly.html#rolling-check">rolling check</a> to measure the distance per turn under load.</p>
+<h2 id="start-here">Start here</h2>
+<p><strong>Open offline.</strong> Clone the repository or extract the full download, keeping its folders together. In your browser, open <code>index.html</code> at the root or <code>docs/interactive/index.html</code> directly. The guide and its interactive WebGL views run via <code>file://</code> without a server.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Reference table"><table>
+<thead>
+<tr>
+<th>If you want to…</th>
+<th>Start with…</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Explore the mechanism</td>
+<td><a href="../index.html#module-3d">Module in 3D</a> · <a href="../index.html#mould-3d">Mould in 3D</a> · <a href="../rm-next/gallery.html#module">CAD renders</a></td>
+</tr>
+<tr>
+<td>Inspect or extract a component</td>
+<td><a href="cad.html">CAD files, units and orientations</a></td>
+</tr>
+<tr>
+<td>Identify parts for one module and its mould</td>
+<td><a href="parts.html">Bill of materials</a> · <a href="../../parts.csv">CSV</a> · <a href="parts.html#illustrated-glossary">Illustrated glossary</a></td>
+</tr>
+<tr>
+<td>See how we cast the white tread</td>
+<td><a href="casting.html">Material safety, mould and inspection</a></td>
+</tr>
+<tr>
+<td>See how the fork, bearings and gears fit</td>
+<td><a href="assembly.html">Assembly and bench checks</a></td>
+</tr>
+</tbody></table></div>
+<h3 id="control-overview">Control overview</h3>
+<p>A <a href="parts.html#electronics">CAN-capable control board and two C610 controllers</a> drive the two motors. The <a href="kinematics.html#inverse-calculation">inverse calculation</a> converts wheel and steering speeds into gearbox output targets. The board requests torque current over the CAN bus and receives rotor angle, speed and actual torque current. The <a href="kinematics.html#control-overview">control overview</a> explains how to track wheel and fork rotation and set steering zero with the <a href="assembly.html#5-align-the-hall-index">OH49E Hall index</a>.</p>
+<h3 id="what-we-use">What we use</h3>
+<p>The <a href="../../../cad/Module-Swerve-64-16.step">assembly STEP</a> contains <strong>91 occurrences</strong> in one static pose. Only the hub and mould tooling have separate fabrication files. <a href="cad.html#module">Extract the remaining custom parts from the assembly</a>, including the fork halves, plates, gears, sleeves and guide rings.</p>
+<p>We recommend toughened PLA, sold as <strong>PLA+, PLA Pro or Tough PLA</strong>. We use <strong>5 walls (perimeters)</strong> and <strong>50% infill</strong> for the crown gears, pinions and hub, with <strong>20% infill</strong> for the other printed module parts. Choose layer height and orientation for your printer.</p>
+<p>A single pour of VytaFlex 50 forms the running surface and fills twelve anchors in the red hub. <a href="assembly.html#1-check-the-hub-and-axle-before-casting">Check the hub on the drive sleeve</a> before casting. The square and pilot have zero nominal clearance.</p>
+<h2 id="workshop-photos">Workshop photos</h2>
+<p>Select any photograph for the full-size image or <a href="../index.html#photos">browse the interactive photo gallery</a>. CAD colours help identify parts. The workshop photographs show a red fork and red mould where the CAD model uses black and turquoise respectively.</p>
+<div class="scroll pictures"><table>
+<thead>
+<tr>
+<th>First view</th>
+<th>Second view</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="../field-photos/mould-open.jpg"><img decoding="async" loading="lazy" src="../field-photos/mould-open-thumb.jpg" alt="The cast wheel sits between four corner screws. The upper ring lies to the right and five nuts sit behind the base."></a></td>
+<td><a href="../field-photos/mould-parts.jpg"><img decoding="async" loading="lazy" src="../field-photos/mould-parts-thumb.jpg" alt="Red mould base with four corner screws and a central screw, the upper ring alongside and the wheel in front."></a></td>
+</tr>
+<tr>
+<td>With the upper ring removed, the wheel rests on the red mould base. The central screw still passes through the hub.</td>
+<td>Removing the wheel reveals the raised locator at the centre of the mould base.</td>
+</tr>
+<tr>
+<td><a href="../field-photos/wheel-socket.jpg"><img decoding="async" loading="lazy" src="../field-photos/wheel-socket-thumb.jpg" alt="Close-up of the square drive socket and the twelve white tread keys around the red hub."></a></td>
+<td><a href="../field-photos/wheel-bore.jpg"><img decoding="async" loading="lazy" src="../field-photos/wheel-bore-thumb.jpg" alt="Wheel lying flat between the two red mould parts, with the circular bore facing up."></a></td>
+</tr>
+<tr>
+<td>The white tread keys into twelve rounded pockets around the red hub. The square drive socket is visible at the centre.</td>
+<td>The hub has a round bore on the face opposite the square drive socket.</td>
+</tr>
+<tr>
+<td><a href="../field-photos/wheel-pinion.jpg"><img decoding="async" loading="lazy" src="../field-photos/wheel-pinion-thumb.jpg" alt="A silver bearing separates the hub from the red drive bevel pinion. The hollow square end of the aluminium tube faces the camera."></a></td>
+<td><a href="../field-photos/wheel-profile.jpg"><img decoding="async" loading="lazy" src="../field-photos/wheel-profile-thumb.jpg" alt="Edge-on view of the white tread, with a silver bearing and a red bevel pinion on each side."></a></td>
+</tr>
+<tr>
+<td>A bearing sits between the wheel and the red bevel pinion. The open end of the 6 × 6 mm aluminium tube is visible at the tip of the pinion.</td>
+<td>Seen edge-on, the wheel has a bearing and a bevel pinion on each side. A fine line runs around the middle of the tread.</td>
+</tr>
+<tr>
+<td><a href="../field-photos/carrier-pinion.jpg"><img decoding="async" loading="lazy" src="../field-photos/carrier-pinion-thumb.jpg" alt="Tilted red fork with the tread projecting through the guide ring and a bevel pinion beside the crown gear."></a></td>
+<td><a href="../field-photos/carrier-bearing.jpg"><img decoding="async" loading="lazy" src="../field-photos/carrier-bearing-thumb.jpg" alt="Silver pivot bearing on the red fork, with a bevel pinion on the left and a crown gear below."></a></td>
+</tr>
+<tr>
+<td>The bevel pinion meshes with the red crown gear. The black guide ring sits on the opposite face of the crown gear.</td>
+<td>The upper pivot bearing fits around the top of the fork. The tread is visible through the side opening.</td>
+</tr>
+<tr>
+<td><a href="../field-photos/gear-stack.jpg"><img decoding="async" loading="lazy" src="../field-photos/gear-stack-thumb.jpg" alt="Side view of the two red crown gears, with the open end of the square aluminium tube visible in the gap."></a></td>
+<td><a href="../field-photos/wheel-opening.jpg"><img decoding="async" loading="lazy" src="../field-photos/wheel-opening-thumb.jpg" alt="Underside of the lower plate with the tread inside the red guide ring, two circular openings to the left and a crown gear below."></a></td>
+</tr>
+<tr>
+<td>The two crown gears sit one above the other in the black frame. The square aluminium tube is visible between them.</td>
+<td>Viewed from the underside, the tread projects through the fork. The red guide ring sits in the black lower plate.</td>
+</tr>
+</tbody></table></div>
+<h2 id="credits-and-terms-of-use">Credits and terms of use</h2>
+<blockquote>
+<p>You are welcome to study this design, adapt it and use it in your own robot, including commercially. Please credit the authors.</p>
+</blockquote>
+<p>This summary is for guidance. The full licences govern the original <a href="cern-ohl-p-2.0.html">mechanical designs and tooling</a> and <a href="cc-by-4.0.html">text and illustrations</a>. See <a href="rights.html">Credits and terms of use</a> for attribution, supplier models and other exclusions.</p>
+</main><footer class="wrap"><nav aria-label="Licences"><a href="license.html">Licences</a><a href="cc-by-4.0.html">CC BY 4.0</a><a href="cern-ohl-p-2.0.html">CERN-OHL-P-2.0</a></nav><a href="#top">Back to top ↑</a></footer></body></html>

@@ -1,0 +1,153 @@
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; style-src 'unsafe-inline'; base-uri 'none'"><title>Kinematics · 64/16 Swerve Module · Mars Attacks!</title><meta property="og:title" content="Kinematics · 64/16 Swerve Module · Mars Attacks!"><meta property="og:type" content="article"><meta property="og:locale" content="en_GB"><meta property="og:url" content="https://pat92fr.github.io/CDR2027_Differential_Swerve_Drive/docs/interactive/reference/kinematics.html"><meta property="og:image" content="https://pat92fr.github.io/CDR2027_Differential_Swerve_Drive/docs/interactive/rm-next/render-module-overview.jpg"><meta property="og:description" content="Design reference for the 64/16 differential swerve module from Mars Attacks!"><style>*{box-sizing:border-box}html{scroll-padding-top:18px}body{margin:0;color:#142936;background:#fafbf9;font:17px/1.6 "Segoe UI",Arial,sans-serif;overflow-wrap:anywhere}.wrap{max-width:1020px;width:92%;margin:auto}header{background:#102637;color:white}header .wrap,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:16px 0}header a,.back:hover{color:white}header span{font:16px Arial,sans-serif}a{color:#006969;text-decoration-thickness:1px;text-underline-offset:.2em}a:hover{color:#994113}a:focus-visible,[tabindex]:focus-visible{outline:3px solid #d97434;outline-offset:3px}nav{display:flex;gap:4px;flex-wrap:wrap;padding:14px 0}nav a{font-size:15px;text-decoration:none;padding:6px 12px;border-radius:6px;font-weight:600}nav a[aria-current],nav a:hover{background:#deedea;color:#064e51}.eyebrow{font:700 .75rem/1.5 "Segoe UI",Arial,sans-serif;color:#096967;letter-spacing:.1em;text-transform:uppercase;padding-top:1.75rem}h1,h2,h3{letter-spacing:-.03em;line-height:1.13;text-wrap:balance}h1{font-size:clamp(2rem,4vw,3rem);margin:.6rem 0 1.5rem}h2{font-size:clamp(1.6rem,3vw,2rem);margin:2.4rem 0 1.25rem;border-top:1px solid #b9d1cf;padding-top:1.6rem}h3{margin-top:1.5rem;font-size:1.35rem}.anchor{display:block;position:relative;top:2rem}p,ol,ul{max-width:82ch}li+li{margin-top:.45rem}ul,ol{padding-left:1.4em}img{max-width:100%;height:auto;vertical-align:middle;border-radius:6px}p:has(img){max-width:none}p>a>img{max-height:540px;object-fit:contain;display:block;margin:auto}pre,code{font: .92em/1.55 Consolas,monospace;background:#e8f1ef;border-radius:4px;white-space:pre-wrap;overflow-wrap:anywhere}pre{padding:1em}.terms{font-size:.875rem;background:#fff;border:1px solid #d3dddb}blockquote{margin:1em 0;padding:.1em 1.3em;background:#ecf4f3;border-left:3px solid #10827e}.scroll{overflow-x:auto;border:1px solid #cfdddb;border-radius:10px;background:white}table{border-collapse:collapse;line-height:1.45;width:100%;font-size:16px}th,td{text-align:left;padding:.8em;border-bottom:1px solid #dce5e2;vertical-align:top;overflow-wrap:normal}th{background:#e5efee;color:#124849}tbody tr:last-child td{border-bottom:0}td img{min-width:105px}.pictures table{table-layout:fixed}.pictures img{width:100%;min-width:0;max-height:350px;object-fit:contain}.pictures td,.pictures th{padding:.55rem;overflow-wrap:anywhere}footer{margin-top:3rem!important;border-top:1px solid #cad6d5;font-size:15px}@media(max-width:720px){body{font-size:16px}nav a{padding:5px 7px;font-size:14px}.eyebrow{padding-top:.7rem}.pictures td,.pictures th{font-size:14px;padding:.4rem .24rem}td,th{padding:.55rem;font-size:14px}td{min-width:95px}.pictures td{min-width:0}header .wrap{padding:10px 0}.terms{font-size:13px}}@media print{body{font-size:11pt}nav,header,footer{display:none!important}.scroll{overflow:visible}tr,img{break-inside:avoid}h2,h3{break-after:avoid}}
+</style></head><body id="top"><header><div class="wrap"><a class="back" href="../index.html">← Design reference</a><span>Mars Attacks!</span></div></header><nav class="wrap" aria-label="Documentation"><a href="readme.html">Overview</a><a href="kinematics.html" aria-current="page">Kinematics</a><a href="parts.html">Parts</a><a href="casting.html">Casting</a><a href="assembly.html">Assembly</a><a href="cad.html">CAD files</a><a href="rights.html">Credits and terms</a></nav><main class="wrap"><div class="eyebrow">64/16 Swerve Module &nbsp; / &nbsp; Kinematics</div><h1 id="how-two-motors-roll-and-steer-one-wheel">How two motors roll and steer one wheel</h1>
+<p><a href="readme.html">Project overview</a> · <a href="../index.html#module-3d">3D module</a> · <a href="../rm-next/gallery.html#transmission">Transmission renders</a> · <a href="assembly.html">Assembly checks</a></p>
+<p>The two gearmotors stay on the upper plate. Each drives a 21-tooth helical pinion. Each pinion meshes with the 64 outer teeth of a crown gear. The bevel teeth on the two crown gears face each other across the wheel axle.</p>
+<p>When the crown gears move together, the fork follows them. When they counter-rotate at equal speeds, the fork stays still and the bevel pinions turn. The pinned 16-tooth pinion drives the square tube. The opposite pinion is an idler.</p>
+<p><a href="../rm-next/gallery.html#transmission"><img decoding="async" loading="lazy" src="../rm-next/cad-transmission-mesh.png" alt="The idler bevel pinion and white tread between the two red crown gears"></a></p>
+<h2 id="choose-a-common-sign-convention">Choose a common sign convention</h2>
+<p><strong>H</strong> comes from the French <em>haut</em> (upper) and <strong>B</strong> from <em>bas</em> (lower). They are the signed speeds, in rpm, of the two <strong>gearbox outputs</strong> driving the upper and lower crown gears. View both shafts from the same direction. If you have rotor speeds from the controllers, divide each by the <a href="https://www.robomaster.com/en-US/products/components/detail/1277">36:1 reduction</a> before using these equations.</p>
+<p>The external mesh reverses direction, so the two crown speeds measured about the same vertical axis are <code>Cu = −21 H / 64</code> and <code>Cl = −21 B / 64</code>. Define positive wheel rotation as the direction produced by positive H and negative B of equal magnitude. Steering is positive in the positive crown direction.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Reference table"><table>
+<thead>
+<tr>
+<th>Output</th>
+<th>From the two crown gears</th>
+<th>From the two shaft speeds</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Fork steering speed S</td>
+<td>(Cu + Cl) / 2</td>
+<td><strong>S = −21 (H + B) / 128</strong></td>
+</tr>
+<tr>
+<td>Wheel speed W relative to the fork</td>
+<td>(Cl − Cu) / 2 × 64 / 16</td>
+<td><strong>W = 21 (H − B) / 32</strong></td>
+</tr>
+</tbody></table></div>
+<p>The factor of four comes from the 64-tooth bevel face driving a 16-tooth pinion. Only the relative motion between the crown gears and the fork goes through that ratio.</p>
+<h2 id="try-three-input-pairs">Try three input pairs</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="Reference table"><table>
+<thead>
+<tr>
+<th>Motion</th>
+<th align="right">H (rpm)</th>
+<th align="right">B (rpm)</th>
+<th align="right">Wheel W (rpm)</th>
+<th align="right">Steering S (rpm)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Roll straight</td>
+<td align="right">+64</td>
+<td align="right">−64</td>
+<td align="right">+84</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td>Steer in place</td>
+<td align="right">+64</td>
+<td align="right">+64</td>
+<td align="right">0</td>
+<td align="right">−21</td>
+</tr>
+<tr>
+<td>Roll and steer</td>
+<td align="right">+64</td>
+<td align="right">0</td>
+<td align="right">+42</td>
+<td align="right">−10.5</td>
+</tr>
+</tbody></table></div>
+<p>These are ideal calculations. Check shaft signs and index position on the assembled module before interpreting sensor readings. Backlash, elastic deformation and slip can affect the result.</p>
+<h2 id="inverse-calculation">Inverse calculation</h2>
+<p>Given desired wheel speed <strong>W</strong> and steering speed <strong>S</strong> in rpm, first find the two target gearbox output speeds.</p>
+<ul>
+<li>Upper output <code>H = (16 W − 64 S) / 21</code></li>
+<li>Lower output <code>B = (−16 W − 64 S) / 21</code></li>
+</ul>
+<p>Roll and steering share both motors. At full straight-line speed the two shafts are already at opposite limits. To steer, first allow some speed margin. At a limit of ±450 rpm, for example, H = +450 and B = −450 leave no margin for steering at that wheel speed.</p>
+<h2 id="from-wheel-speed-to-distance">From wheel speed to distance</h2>
+<p>Measure <strong>C</strong>, the distance travelled per wheel revolution under the intended load, in millimetres. Then <code>speed in mm/s = W × C / 60</code>. Use the <a href="assembly.html#rolling-check">rolling check</a> to measure C. For a first estimate in m/s the simulator uses <code>W × π × 0.049625 / 60</code>. The 49.625 mm diameter is the unloaded CAD dimension at the tread centre.</p>
+<h2 id="speed-and-torque-limits">Speed and torque limits</h2>
+<p>The team measured <strong>450 rpm</strong> at the gearbox output and uses it as the simulator reference. <a href="https://www.robomaster.com/en-US/products/components/detail/1277">DJI’s M2006 P36 data</a> list 500 rpm at no load, 416 rpm maximum at 1 N·m and 1 N·m maximum continuous output torque. The two sets of calculations below use <strong>separate operating conditions</strong>.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Reference table"><table>
+<thead>
+<tr>
+<th>Quantity</th>
+<th>Ideal calculation for one module</th>
+<th align="right">Theoretical, no losses</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Wheel speed / gearbox output speed, pure roll</td>
+<td>21 / 16</td>
+<td align="right">× 1.3125</td>
+</tr>
+<tr>
+<td>Wheel speed at opposite 450 rpm outputs</td>
+<td>21 × (450 + 450) / 32</td>
+<td align="right">590.6 rpm</td>
+</tr>
+<tr>
+<td>Travel speed at the unloaded diameter</td>
+<td>590.6 × π × 0.049625 / 60</td>
+<td align="right">1.53 m/s</td>
+</tr>
+<tr>
+<td>Steering speed at equal 450 rpm outputs, magnitude</td>
+<td>21 × (450 + 450) / 128</td>
+<td align="right">147.7 rpm or 886°/s</td>
+</tr>
+<tr>
+<td>Wheel torque, pure roll at 1 N·m per output</td>
+<td>2 × 16 / 21</td>
+<td align="right">1.52 N·m</td>
+</tr>
+<tr>
+<td>Tractive force at the tread</td>
+<td>Wheel torque / 0.02481 m</td>
+<td align="right">61 N</td>
+</tr>
+<tr>
+<td>Steering torque, pure steering at 1 N·m per output</td>
+<td>2 × 64 / 21</td>
+<td align="right">6.1 N·m</td>
+</tr>
+</tbody></table></div>
+<p>The traction figure is an upper bound. Grip and the load carried by the wheel can limit the force before the gear train does. None of these calculated figures is a measured performance result.</p>
+<h2 id="control-overview">Control overview</h2>
+<p><strong>What connects to the motors?</strong> Each M2006 P36 uses one DJI RoboMaster C610 controller. A <a href="parts.html#electronics">CAN-capable control board</a> communicates with both over the Controller Area Network (CAN) bus. The <a href="#inverse-calculation">inverse calculation</a> gives target shaft speeds. The control loop compares them with feedback and sends torque-current requests to the controllers.</p>
+<p><strong>What comes back?</strong> The <a href="https://rm-static.djicdn.com/tem/17348/RoboMaster%20C610%20Brushless%20DC%20Motor%20Speed%20Controller%20User%20Guide.pdf#page=8">DJI C610 user guide, pages 8–9</a> describes an eight-byte feedback frame per motor.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Reference table"><table>
+<thead>
+<tr>
+<th>Bytes</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>0–1</td>
+<td>Rotor mechanical angle, 0 to 8191 counts per revolution</td>
+</tr>
+<tr>
+<td>2–3</td>
+<td>Rotor speed in rpm</td>
+</tr>
+<tr>
+<td>4–5</td>
+<td>Actual torque current</td>
+</tr>
+<tr>
+<td>6–7</td>
+<td>Unused, both zero</td>
+</tr>
+</tbody></table></div>
+<p><strong>How do we track the wheel and fork?</strong> Unwrap each rotor angle by counting crossings of the 8191-to-0 boundary in both directions. Convert the accumulated change to turns by dividing by 8192, then divide by 36 to obtain gearbox output turns. Use the same shaft signs as for speed. The following equations use θH and θB for changes in gearbox output angle, both in the same unit.</p>
+<ul>
+<li>Wheel rotation relative to the fork <code>Δwheel = 21 × (θH − θB) / 32</code></li>
+<li>Fork rotation <code>Δfork = −21 × (θH + θB) / 128</code></li>
+</ul>
+<p><strong>Where is steering zero?</strong> Encoder changes give relative travel. At start-up, the fork turns until its magnet passes the OH49E Hall sensor. This crossing establishes the absolute reference. Use the calibrated offset from that reference to track the fork angle. See <a href="assembly.html#5-align-the-hall-index">Align the Hall index</a>.</p>
+</main><footer class="wrap"><nav aria-label="Licences"><a href="license.html">Licences</a><a href="cc-by-4.0.html">CC BY 4.0</a><a href="cern-ohl-p-2.0.html">CERN-OHL-P-2.0</a></nav><a href="#top">Back to top ↑</a></footer></body></html>

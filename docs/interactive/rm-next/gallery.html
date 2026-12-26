@@ -1,0 +1,518 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' file:; base-uri 'none'; form-action 'none'">
+<meta name="author" content="Mars Attacks!">
+<meta name="description" content="Explore 36 CAD renders and sections of the 64/16 differential swerve module, its transmission, the cast wheel and the mould.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:site_name" content="Mars Attacks!">
+<meta property="og:title" content="64/16 Swerve Module · Technical gallery">
+<meta property="og:description" content="Explore 36 CAD renders and sections of the 64/16 differential swerve module, its transmission, the cast wheel and the mould.">
+<meta property="og:url" content="https://pat92fr.github.io/CDR2027_Differential_Swerve_Drive/docs/interactive/rm-next/gallery.html">
+<meta property="og:image" content="https://pat92fr.github.io/CDR2027_Differential_Swerve_Drive/docs/interactive/rm-next/render-module-overview.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="2400">
+<meta property="og:image:height" content="1600">
+<meta property="og:image:alt" content="Two black gearmotors above red crown gears between the upper and lower plates.">
+<title>64/16 Swerve Module · Technical gallery</title>
+<style>
+
+
+*{box-sizing:border-box}body{margin:0;color:#142432;background:#f3f5f6;font:16px/1.45 'Segoe UI',sans-serif}main{max-width:1450px;margin:auto;padding:26px 4vw}header,.bar,nav,footer,.mini,.controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,footer,.bar{justify-content:space-between}h1,h2,p{margin:0}h1{font-size:clamp(25px,3vw,40px);font-weight:690;letter-spacing:-.043em}header span,footer{font-size:14px;color:#51616d}nav{gap:4px;padding:18px 0}a{color:inherit;text-underline-offset:4px}nav a,.controls a,button{padding:9px 14px;text-decoration:none;border:0;border-radius:7px;cursor:pointer;background:transparent;font:600 14px 'Segoe UI',sans-serif;color:inherit}nav a:hover,button:hover,.controls a:hover{background:#dde5eb}nav a[aria-current=true],.controls .open{background:#16334b;color:white}.stage{display:grid;grid-template-columns:minmax(0,2.1fr) minmax(270px,1fr);background:white;box-shadow:0 6px 21px #1f34470a;border:1px solid #dfe5e8;border-radius:14px;overflow:hidden}.hero{position:relative;display:flex;align-items:center;background:#101b28}.hero img{width:100%;height:auto;display:block;cursor:zoom-in}.caption{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:18px;padding:clamp(22px,3vw,44px)}.tag{font:650 12px/1.4 'Segoe UI',sans-serif;letter-spacing:.1em;color:#9e3320;text-transform:uppercase}h2{font-size:clamp(23px,2.3vw,32px);line-height:1.13;letter-spacing:-.035em}.caption p{color:#495c6a;max-width:36em}.bar{width:100%;font-size:14px;color:#4b6170;border-top:1px solid #e4e9ec;padding-top:12px;gap:5px}.mini{gap:6px}button{background:#edf1f4;font-size:19px;padding:5px 13px}.controls{gap:3px}.controls a{padding:10px 12px}.strip{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:15px;margin:20px auto 28px}.tile{display:block;color:#334b5d;text-decoration:none;font-size:13px;font-weight:600;line-height:1.25}.tile img{display:block;width:100%;border-radius:8px;aspect-ratio:3/2;margin-bottom:8px;border:1px solid #d6dfe5}.tile[aria-current=true] img,.tile:hover img{outline:3px solid #d54d24;outline-offset:1px}.tile[aria-current=true]{color:#a53618}details{font-size:14px;color:#485d6c;max-width:88ch}details p{margin:10px 0}summary{cursor:pointer;font-weight:600}footer{padding:16px 0;border-top:1px solid #d5dfe6;margin-top:22px;align-items:baseline}a:focus-visible,button:focus-visible{outline:3px solid #007987}
+@media(max-width:850px){.stage{grid-template-columns:1fr}.caption{padding:17px 20px;gap:10px}.strip{grid-template-columns:repeat(3,minmax(0,1fr))}main{padding:15px 3.5vw}nav a{padding:8px 10px}header{gap:3px}.caption p{max-width:none}.tile{font-size:12px}nav{padding:12px 0}.bar{padding-top:8px}}@media(max-width:460px){.strip{grid-template-columns:repeat(2,minmax(0,1fr))}.controls a{font-size:13px}}
+.team{font:normal 400 17px/1.35 Arial,sans-serif;color:#314b5d}header{align-items:flex-end}.hero img{aspect-ratio:3/2}@media(max-width:600px){.team{font-size:15px}}
+
+html{scroll-behavior:auto}body{font-family:"Segoe UI",Arial,sans-serif}
+.context,.guide,.method{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.context{justify-content:space-between;padding:0 0 15px;border-bottom:1px solid #d5dfe6;margin-bottom:16px}
+.context .guide{gap:16px;font-size:14px;color:#294c63}
+.context .team{font-size:16px}.context .cup{font-size:14px;color:#4b6170}
+.context div{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+
+.hero{justify-content:center}.hero img{object-fit:contain}
+.hero .error{padding:18px;color:white;text-align:center}
+[hidden]{display:none!important}.method{gap:8px}.method img{display:block;border-radius:4px}
+summary{padding:7px 0}.tile img{height:auto;object-fit:contain}.tile{overflow-wrap:anywhere}
+nav a,.mini button{min-height:40px}.mini button{min-width:42px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #007987;outline-offset:3px}
+.controls{gap:4px}.controls a.open:hover{background:#234e6f}.controls a.save:hover{background:#e5edf1}
+.caption .tag{letter-spacing:.085em}.caption,.controls{min-width:0}
+.bar span{font-variant-numeric:tabular-nums}
+footer{align-items:flex-start}footer small{margin-top:7px;font-size:14px}
+details{max-width:90ch}.static-list{padding-left:22px}.static-list li{margin:8px 0}
+.static-list p{font-size:15px;color:#425969}.fallback h2{margin-top:30px}
+@media(max-width:850px){.context{gap:9px;padding-bottom:10px;margin-bottom:12px}.context div{gap:3px 9px}.context .guide{gap:14px;line-height:1.75}header{align-items:flex-start;flex-direction:column}.caption{gap:10px}.stage{scroll-margin-top:8px}}
+@media(max-width:460px){.context .cup{font-size:13px}.caption{padding:14px 16px}.caption p{font-size:15px}.mini button{min-height:42px}.controls a{padding:10px 11px}.tag{font-size:11px}.context .guide{gap:13px}nav{gap:2px}.tile{font-size:13px}nav a{font-size:14px;padding:8px 9px}}
+
+.intro{margin:8px 0 0;color:#415969;max-width:98ch;font-size:15px}
+.credit-list{display:grid;gap:4px;font-size:14px;line-height:1.55}
+footer .credit-list{margin-top:7px;text-align:right}
+#local-tip{font-size:14px}
+.glossary{border-top:1px solid #d5dfe6;margin-top:8px}
+.glossary summary{padding:14px 0 4px}
+.glossary dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:16px;margin:12px 0 0}
+.glossary dt{font-weight:650;color:#234e6f}
+.glossary dd{margin:4px 0 0}
+.glossary{max-width:none}
+@media(max-width:850px){footer .credit-list{text-align:left}.intro{font-size:14px}.credit-list{gap:0}header{gap:7px}.caption{padding:16px 18px}}
+</style>
+<noscript><style>.interactive{display:none!important}</style></noscript>
+</head>
+<body>
+<main>
+<div class="context">
+  <div><span class="team">Mars Attacks!</span><span class="cup">French Robotics Cup (<span lang="fr">Coupe de France de Robotique</span>)</span></div>
+  <div class="guide"><a href="../index.html">← Design reference</a><a href="../index.html#module-3d">Module in 3D</a><a href="../index.html#mould-3d">Mould in 3D</a></div>
+</div>
+<header><h1>64/16 Swerve Module</h1>
+  <div class="credit-list"><span>Module design by Pat92fr and Mike 118</span><span>Wheel design by Pat92fr</span></div>
+</header>
+<p class="intro">These 36 views come from RM Next, the CAD and rendering software we use. Colours help identify parts and may differ from the workshop photographs.</p>
+<nav aria-label="Gallery sections" class="interactive"><a href="#module">Module</a>
+<a href="#sections">Sections X · Y · Z</a>
+<a href="#transmission">Transmission</a>
+<a href="#wheel">Wheel</a>
+<a href="#mould">Mould</a></nav>
+<section class="stage interactive" aria-label="Selected image">
+  <a class="hero" href="render-module-overview.jpg" target="_blank" rel="noopener">
+    <img src="render-module-overview.jpg" width="2400" height="1600" alt="Two black gearmotors above red crown gears between the upper and lower plates.">
+    <span class="error" role="status" hidden>Image unavailable. Check that the image file is in the gallery folder.</span>
+  </a>
+  <div class="caption">
+    <div class="tag">RM Next · Photorealistic render</div>
+    <h2 aria-live="polite">Three-quarter view</h2>
+    <p id="description">The two gearmotors sit on the upper plate. Each drives one of the two 64-tooth crown gears below it.</p>
+    <div class="bar"><span id="count">1 of 9</span>
+      <div class="mini"><button type="button" id="prev" title="Previous image (left arrow)" aria-label="Previous image" aria-keyshortcuts="ArrowLeft">←</button><button type="button" id="next" title="Next image (right arrow)" aria-label="Next image" aria-keyshortcuts="ArrowRight">→</button></div>
+    </div>
+    <div class="controls"><a class="open" href="render-module-overview.jpg" target="_blank" rel="noopener">Open full size ↗</a><a class="save" target="_blank" rel="noopener" href="render-module-overview.jpg" download="render-module-overview.jpg">Download JPEG</a></div>
+    <p id="local-tip" hidden>To save a copy, open the image full size and press Ctrl+S or ⌘S, or press and hold on a touchscreen.</p>
+  </div>
+</section>
+<div class="strip interactive" role="group" aria-label="Views in this section"></div>
+<noscript><div class="fallback">
+  <p>Open any image below to view it full size.</p>
+  <nav aria-label="Gallery sections"><a href="#module">Module</a>
+<a href="#sections">Sections X · Y · Z</a>
+<a href="#transmission">Transmission</a>
+<a href="#wheel">Wheel</a>
+<a href="#mould">Mould</a></nav>
+  <section id="module"><h2>Module</h2><ol class="static-list"><li id="module-overview"><a href="render-module-overview.jpg">Three-quarter view</a><p>The two gearmotors sit on the upper plate. Each drives one of the two 64-tooth crown gears below it.</p></li>
+<li id="module-side"><a href="render-module-side.jpg">Right-angle drive</a><p>The 16-tooth bevel pinion meshes with the upper and lower crown gears. Its axis runs along the wheel axle.</p></li>
+<li id="module-underside"><a href="render-module-underside.jpg">Underside</a><p>The white tread projects through a circular opening in the lower plate.</p></li>
+<li id="module-low-angle"><a href="render-module-low-angle.jpg">Fork and tread</a><p>The lower plate has a circular opening so the fork can turn as the wheel rolls.</p></li>
+<li id="module-top"><a href="render-module-top.jpg">Upper plate</a><p>The white Hall sensor slide sits beside the fork cap. The cap carries the magnet that marks the steering reference.</p></li>
+<li id="module-mount"><a href="render-module-mount.jpg">Mounting face</a><p>Four T-nuts connect the module to slotted aluminium profiles. There are two on each edge of the mounting face.</p></li>
+<li id="module-orthographic"><a href="cad-module-orthographic.png">Orthographic view</a><p>Four standoffs hold the upper and lower plates apart, leaving room for the two crown gears.</p></li>
+<li id="module-side-elevation"><a href="cad-module-side-elevation.png">Side elevation</a><p>The bevel pinion sits between the two crown gears. The wheel tread extends below the lower plate.</p></li>
+<li id="module-guide-ring"><a href="cad-module-guide-ring.png">Lower guide ring</a><p>The PLA guide rings act as plain bearings. With the parts centred, the CAD model allows 0.10 mm per side between the fork and each ring and between each ring and its plate.</p></li></ol></section>
+<section id="sections"><h2>Sections X · Y · Z</h2><ol class="static-list"><li id="section-x"><a href="cad-section-x.png">X section · tread retention</a><p>At X = +0.12 mm, the cut shows how the cast tread fills all twelve pockets around the hub.</p></li>
+<li id="section-y"><a href="cad-section-y.png">Y section · wheel axle</a><p>The section at Y = −0.12 mm follows the square aluminium tube through the hub. Bearings support the axle on either side of the wheel.</p></li>
+<li id="section-z"><a href="cad-section-z.png">Z section · gear mesh</a><p>The two input pinions sit at different heights. At Z = +8.50 mm the cut passes through the teeth of one pinion and the body of the other.</p></li>
+<li id="section-bevel-drive"><a href="cad-section-bevel-drive.png">Right-angle drive detail</a><p>This close-up at Y = −0.12 mm shows how the sleeves and pinions fit onto the wheel axle.</p></li>
+<li id="section-input"><a href="cad-section-input.png">Y section · motor drive</a><p>The cut at Y = −14.25 mm passes through a gearbox output shaft and its input pinion. Only the internal features supplied in the component models are shown.</p></li></ol></section>
+<section id="transmission"><h2>Transmission</h2><ol class="static-list"><li id="transmission-overview"><a href="render-transmission-overview.jpg">Crown gears and wheel</a><p>The plates and fork are hidden here. The crown gears, pinions and wheel are still in their assembled positions.</p></li>
+<li id="transmission-inputs"><a href="render-transmission-inputs.jpg">Upper and lower inputs</a><p>Each gearbox output drives a 21-tooth input pinion. One pinion meshes with the upper crown gear and the other with the lower crown gear.</p></li>
+<li id="transmission-bevel"><a href="render-transmission-bevel.jpg">Between the crown gears</a><p>The bevel pinion on the wheel axle sits between the inward-facing teeth of the two crown gears.</p></li>
+<li id="transmission-layout"><a href="cad-transmission-layout.png">Gear layout</a><p>Gold identifies the pinions, orange the crown gears and red the wheel hub. The colours distinguish parts that overlap in this view.</p></li>
+<li id="transmission-shafts"><a href="cad-transmission-shafts.png">Input shafts</a><p>The transverse pins connect the input pinions to the gearbox output shafts. The bearings sit below the pinions.</p></li>
+<li id="transmission-mesh"><a href="cad-transmission-mesh.png">Bevel pinion in mesh</a><p>The view is slightly off the wheel axis so you can see where the bevel pinion engages both crown gears.</p></li></ol></section>
+<section id="wheel"><h2>Wheel</h2><ol class="static-list"><li id="wheel-profile"><a href="render-wheel-profile.jpg">T61 wheel</a><p>T61 identifies this wheel design. The white VytaFlex 50 tread locks into twelve rounded pockets in the red hub.</p></li>
+<li id="wheel-socket"><a href="render-wheel-socket.jpg">Square drive socket</a><p>The square end of the drive sleeve fits into this recess in the hub. Its round pilot fits the smaller bore behind it.</p></li>
+<li id="wheel-reverse"><a href="render-wheel-reverse.jpg">Reverse face</a><p>The circular bore opens onto the face opposite the square socket.</p></li>
+<li id="wheel-keys"><a href="render-wheel-keys.jpg">Twelve tread keys</a><p>The face view shows the even spacing of the twelve keys around the hub.</p></li>
+<li id="wheel-hub"><a href="render-wheel-hub.jpg">Hub before casting</a><p>Each of the twelve pockets opens onto the outer surface of the hub through a narrow slot.</p></li>
+<li id="wheel-tread"><a href="cad-wheel-tread.png">Crowned tread</a><p>The tread curves outwards towards the centre of its width, giving the wheel a crowned profile.</p></li>
+<li id="wheel-tread-section"><a href="cad-wheel-tread-section.png">Tread section</a><p>The cut at local Z = +5.75 mm passes through all twelve tread keys.</p></li>
+<li id="wheel-hub-section"><a href="cad-wheel-hub-section.png">Hub section</a><p>At local Y = −3.69 mm, the section shows where the square socket steps down to the circular bore.</p></li></ol></section>
+<section id="mould"><h2>Mould</h2><ol class="static-list"><li id="mould-tools"><a href="render-mould-tools.jpg">V4 mould and cups</a><p>V4 identifies this version of the casting tooling. Beside the mould are two measuring cups and a larger mixing cup with a pouring spout.</p></li>
+<li id="mould-exploded"><a href="render-mould-exploded.jpg">Exploded mould</a><p>The finished wheel is shown for reference. During casting, the locator centres the hub on the base and the tread forms around it.</p></li>
+<li id="mould-clamp"><a href="render-mould-clamp.jpg">Clamping the hub</a><p>The central nut and washer hold the hub down. Four corner nuts clamp the upper ring to the base.</p></li>
+<li id="mould-cavity"><a href="render-mould-cavity.jpg">Wheel cavity</a><p>The white tread marks the space filled during casting. The upper ring and base have gripping tabs set at right angles to each other.</p></li>
+<li id="mould-top"><a href="render-mould-top.jpg">Casting tools from above</a><p>The two smaller cups hold the separate components. The larger cup has a spout for pouring the mixture into the mould.</p></li>
+<li id="mould-assembly"><a href="cad-mould-assembly.png">Mould and cups</a><p>The outlines show the split between the mould halves and the pouring spout on the larger cup.</p></li>
+<li id="mould-stack"><a href="cad-mould-stack.png">Parts along the clamping axis</a><p>The base, finished wheel, upper ring and fasteners are spaced along the clamping axis to show how the parts line up.</p></li>
+<li id="mould-section"><a href="cad-mould-section.png">Mould section</a><p>At Y = −0.05 mm, the cut reveals the locator inside the hub and the central screw that holds the hub against the base.</p></li></ol></section>
+</div></noscript>
+<details class="glossary interactive">
+  <summary>Illustrated glossary</summary>
+  <dl>
+    <div><dt><a href="#transmission-layout">Crown gear and pinion</a></dt><dd>A 21-tooth input pinion drives the outer teeth of each 64-tooth crown gear. The inner teeth mesh with the 16-tooth bevel pinions.</dd></div>
+    <div><dt><a href="#module-guide-ring">Guide ring</a></dt><dd>The PLA rings act as plain bearings. With the parts centred, the fork and the plate each have 0.10 mm clearance per side against the ring.</dd></div>
+    <div><dt><a href="#module-orthographic">Plates and standoffs</a></dt><dd>The upper plate carries the motors. Four standoffs set the gap between the upper and lower plates.</dd></div>
+    <div><dt><a href="#module-top">Fork cap and Hall sensor slide</a></dt><dd>The magnet in the fork cap passes the Hall sensor on the white slide to give a steering reference.</dd></div>
+    <div><dt><a href="#wheel-keys">Hub and tread</a></dt><dd>The hub is the rigid centre of the wheel. The cast tread grips the hub through twelve rounded pockets.</dd></div>
+    <div><dt><a href="#mould-section">Mould locator</a></dt><dd>The raised part of the mould base centres the hub while the tread is cast around it.</dd></div>
+  </dl>
+</details>
+<footer>
+  <details><summary>How the views were made</summary>
+    <p class="method"><img src="rm-next-logo.png" alt="RM Next logo" width="26" height="26"><strong>RM Next · Assembly and Photorealistic workspaces</strong></p>
+    <p>We used the saved CAD solids and component positions to prepare each scene. The RM Next Assembly capture engine produced the 17 technical views off screen. Hatching shows where the section plane cuts the component meshes. Each plane coordinate is relative to the object shown.</p>
+    <p>For the 19 photorealistic renders, we ran the RM Next Photorealistic workspace script locally with Blender 4.5.14 LTS and its Cycles renderer. The RM Next logo identifies these renders.</p>
+    <p>Some parts are hidden to reveal the transmission. The exploded mould views include the finished wheel for reference. The tread is cast directly around the hub.</p>
+    <p>Catalogue screws have smooth shanks and simplified drive recesses. The bearing models show the rings and shields but omit the balls and cages. The images illustrate the geometry. Physical clearance and performance need separate checks.</p>
+  </details>
+  <div class="credit-list"><span>Module design by Pat92fr and Mike 118</span><span>Wheel design by Pat92fr</span><span>36 views · JPEG and PNG · 2,400 × 1,600</span></div>
+</footer>
+</main>
+<script>
+'use strict'
+const groups = [
+  [
+    "module",
+    "Module",
+    [
+      [
+        "render-module-overview.jpg",
+        "module-overview",
+        "Three-quarter view",
+        "The two gearmotors sit on the upper plate. Each drives one of the two 64-tooth crown gears below it.",
+        "Two black gearmotors above red crown gears between the upper and lower plates."
+      ],
+      [
+        "render-module-side.jpg",
+        "module-side",
+        "Right-angle drive",
+        "The 16-tooth bevel pinion meshes with the upper and lower crown gears. Its axis runs along the wheel axle.",
+        "A small red bevel pinion between two crown gears, with the white tread behind it."
+      ],
+      [
+        "render-module-underside.jpg",
+        "module-underside",
+        "Underside",
+        "The white tread projects through a circular opening in the lower plate.",
+        "White wheel tread inside a red guide ring on the underside of the module."
+      ],
+      [
+        "render-module-low-angle.jpg",
+        "module-low-angle",
+        "Fork and tread",
+        "The lower plate has a circular opening so the fork can turn as the wheel rolls.",
+        "Low-angle view of the white tread in the black fork, with a red guide ring surrounding the fork."
+      ],
+      [
+        "render-module-top.jpg",
+        "module-top",
+        "Upper plate",
+        "The white Hall sensor slide sits beside the fork cap. The cap carries the magnet that marks the steering reference.",
+        "Two black gearmotors and a white Hall sensor slide beside the red fork cap."
+      ],
+      [
+        "render-module-mount.jpg",
+        "module-mount",
+        "Mounting face",
+        "Four T-nuts connect the module to slotted aluminium profiles. There are two on each edge of the mounting face.",
+        "Rear view showing four silver T-nuts on the black mounting face."
+      ],
+      [
+        "cad-module-orthographic.png",
+        "module-orthographic",
+        "Orthographic view",
+        "Four standoffs hold the upper and lower plates apart, leaving room for the two crown gears.",
+        "Outlined view of both plates with silver standoffs and red crown gears between them."
+      ],
+      [
+        "cad-module-side-elevation.png",
+        "module-side-elevation",
+        "Side elevation",
+        "The bevel pinion sits between the two crown gears. The wheel tread extends below the lower plate.",
+        "Side elevation of the two crown gears and the bevel pinion on the wheel axle."
+      ],
+      [
+        "cad-module-guide-ring.png",
+        "module-guide-ring",
+        "Lower guide ring",
+        "The PLA guide rings act as plain bearings. With the parts centred, the CAD model allows 0.10 mm per side between the fork and each ring and between each ring and its plate.",
+        "Underside of the lower plate showing a red guide ring around the fork and white tread."
+      ]
+    ]
+  ],
+  [
+    "sections",
+    "Sections X · Y · Z",
+    [
+      [
+        "cad-section-x.png",
+        "section-x",
+        "X section · tread retention",
+        "At X = +0.12 mm, the cut shows how the cast tread fills all twelve pockets around the hub.",
+        "Hatched wheel cross-section showing twelve rounded keys of tread material in the red hub."
+      ],
+      [
+        "cad-section-y.png",
+        "section-y",
+        "Y section · wheel axle",
+        "The section at Y = −0.12 mm follows the square aluminium tube through the hub. Bearings support the axle on either side of the wheel.",
+        "Lengthwise cut through the wheel axle, hub, sleeves and bearing seats in the two fork halves."
+      ],
+      [
+        "cad-section-z.png",
+        "section-z",
+        "Z section · gear mesh",
+        "The two input pinions sit at different heights. At Z = +8.50 mm the cut passes through the teeth of one pinion and the body of the other.",
+        "Plan section through a crown gear with two input pinions alongside it."
+      ],
+      [
+        "cad-section-bevel-drive.png",
+        "section-bevel-drive",
+        "Right-angle drive detail",
+        "This close-up at Y = −0.12 mm shows how the sleeves and pinions fit onto the wheel axle.",
+        "Enlarged axle section with sleeves and bevel gears on either side of the hub."
+      ],
+      [
+        "cad-section-input.png",
+        "section-input",
+        "Y section · motor drive",
+        "The cut at Y = −14.25 mm passes through a gearbox output shaft and its input pinion. Only the internal features supplied in the component models are shown.",
+        "Vertical cut through a gearmotor and its input pinion alongside the wheel."
+      ]
+    ]
+  ],
+  [
+    "transmission",
+    "Transmission",
+    [
+      [
+        "render-transmission-overview.jpg",
+        "transmission-overview",
+        "Crown gears and wheel",
+        "The plates and fork are hidden here. The crown gears, pinions and wheel are still in their assembled positions.",
+        "Two red crown gears encircling the wheel, with a bevel pinion between them and an input pinion to the right."
+      ],
+      [
+        "render-transmission-inputs.jpg",
+        "transmission-inputs",
+        "Upper and lower inputs",
+        "Each gearbox output drives a 21-tooth input pinion. One pinion meshes with the upper crown gear and the other with the lower crown gear.",
+        "Two input pinions with teeth at different heights beside the two red crown gears."
+      ],
+      [
+        "render-transmission-bevel.jpg",
+        "transmission-bevel",
+        "Between the crown gears",
+        "The bevel pinion on the wheel axle sits between the inward-facing teeth of the two crown gears.",
+        "A small red bevel pinion in the gap between the crown gears, with the wheel behind it."
+      ],
+      [
+        "cad-transmission-layout.png",
+        "transmission-layout",
+        "Gear layout",
+        "Gold identifies the pinions, orange the crown gears and red the wheel hub. The colours distinguish parts that overlap in this view.",
+        "Colour-coded view of the crown gears, wheel hub and input pinions."
+      ],
+      [
+        "cad-transmission-shafts.png",
+        "transmission-shafts",
+        "Input shafts",
+        "The transverse pins connect the input pinions to the gearbox output shafts. The bearings sit below the pinions.",
+        "Two gold input pinions with transverse pins and bearing supports."
+      ],
+      [
+        "cad-transmission-mesh.png",
+        "transmission-mesh",
+        "Bevel pinion in mesh",
+        "The view is slightly off the wheel axis so you can see where the bevel pinion engages both crown gears.",
+        "Small gold bevel pinion engaging the orange crown gears above and below it."
+      ]
+    ]
+  ],
+  [
+    "wheel",
+    "Wheel",
+    [
+      [
+        "render-wheel-profile.jpg",
+        "wheel-profile",
+        "T61 wheel",
+        "T61 identifies this wheel design. The white VytaFlex 50 tread locks into twelve rounded pockets in the red hub.",
+        "Upright wheel with a white cast tread, red hub and square drive socket."
+      ],
+      [
+        "render-wheel-socket.jpg",
+        "wheel-socket",
+        "Square drive socket",
+        "The square end of the drive sleeve fits into this recess in the hub. Its round pilot fits the smaller bore behind it.",
+        "Oblique view into the square socket and the smaller round bore behind it."
+      ],
+      [
+        "render-wheel-reverse.jpg",
+        "wheel-reverse",
+        "Reverse face",
+        "The circular bore opens onto the face opposite the square socket.",
+        "Reverse side of the red hub with a round bore at the centre."
+      ],
+      [
+        "render-wheel-keys.jpg",
+        "wheel-keys",
+        "Twelve tread keys",
+        "The face view shows the even spacing of the twelve keys around the hub.",
+        "White tread forming twelve evenly spaced keys in the red hub."
+      ],
+      [
+        "render-wheel-hub.jpg",
+        "wheel-hub",
+        "Hub before casting",
+        "Each of the twelve pockets opens onto the outer surface of the hub through a narrow slot.",
+        "Bare red hub with a square socket and twelve empty retention pockets."
+      ],
+      [
+        "cad-wheel-tread.png",
+        "wheel-tread",
+        "Crowned tread",
+        "The tread curves outwards towards the centre of its width, giving the wheel a crowned profile.",
+        "Oblique CAD view showing the curved running surface of the white tread."
+      ],
+      [
+        "cad-wheel-tread-section.png",
+        "wheel-tread-section",
+        "Tread section",
+        "The cut at local Z = +5.75 mm passes through all twelve tread keys.",
+        "Hatched cross-section through the tread and its twelve interlocking keys."
+      ],
+      [
+        "cad-wheel-hub-section.png",
+        "wheel-hub-section",
+        "Hub section",
+        "At local Y = −3.69 mm, the section shows where the square socket steps down to the circular bore.",
+        "Section through the square recess and the smaller through-bore in the hub."
+      ]
+    ]
+  ],
+  [
+    "mould",
+    "Mould",
+    [
+      [
+        "render-mould-tools.jpg",
+        "mould-tools",
+        "V4 mould and cups",
+        "V4 identifies this version of the casting tooling. Beside the mould are two measuring cups and a larger mixing cup with a pouring spout.",
+        "Turquoise mould with a white tread around the red hub, two small measuring cups and a larger mixing cup."
+      ],
+      [
+        "render-mould-exploded.jpg",
+        "mould-exploded",
+        "Exploded mould",
+        "The finished wheel is shown for reference. During casting, the locator centres the hub on the base and the tread forms around it.",
+        "Upper ring and fasteners above the finished wheel, with the locator on the base below."
+      ],
+      [
+        "render-mould-clamp.jpg",
+        "mould-clamp",
+        "Clamping the hub",
+        "The central nut and washer hold the hub down. Four corner nuts clamp the upper ring to the base.",
+        "Silver washer and central nut on the red hub, with four nuts around the mould."
+      ],
+      [
+        "render-mould-cavity.jpg",
+        "mould-cavity",
+        "Wheel cavity",
+        "The white tread marks the space filled during casting. The upper ring and base have gripping tabs set at right angles to each other.",
+        "Top view of the mould with the white tread surrounding the hub and two pairs of tabs."
+      ],
+      [
+        "render-mould-top.jpg",
+        "mould-top",
+        "Casting tools from above",
+        "The two smaller cups hold the separate components. The larger cup has a spout for pouring the mixture into the mould.",
+        "Overhead view of an open casting mould, two measuring cups and a mixing cup with a spout."
+      ],
+      [
+        "cad-mould-assembly.png",
+        "mould-assembly",
+        "Mould and cups",
+        "The outlines show the split between the mould halves and the pouring spout on the larger cup.",
+        "Outlined CAD view of the mould, two measuring cups and a mixing cup."
+      ],
+      [
+        "cad-mould-stack.png",
+        "mould-stack",
+        "Parts along the clamping axis",
+        "The base, finished wheel, upper ring and fasteners are spaced along the clamping axis to show how the parts line up.",
+        "Exploded technical view with the five screws in the base and the nuts above the upper ring."
+      ],
+      [
+        "cad-mould-section.png",
+        "mould-section",
+        "Mould section",
+        "At Y = −0.05 mm, the cut reveals the locator inside the hub and the central screw that holds the hub against the base.",
+        "Hatched section through the mould cavity, locator, central screw, washer and nut."
+      ]
+    ]
+  ]
+]
+const q = s => document.querySelector(s)
+let list = [], idx = 0, group = ''
+const image = q('.hero img')
+if (location.protocol === 'file:') {
+  q('.save').hidden = true
+  q('#local-tip').hidden = false
+}
+function imageStatus(ok) {
+  image.hidden = !ok
+  q('.hero .error').hidden = ok
+}
+image.addEventListener('load', () => imageStatus(true))
+image.addEventListener('error', () => imageStatus(false))
+function jump(i) {
+  location.hash = list[(i + list.length) % list.length][1]
+}
+function show() {
+  const key = location.hash.slice(1)
+  const [slug, label, rows] = groups.find(g => g[0] === key || g[2].some(r => r[1] === key)) || groups[0]
+  list = rows
+  idx = Math.max(0, rows.findIndex(r => r[1] === key))
+  if (slug !== group) {
+    group = slug
+    document.querySelectorAll('nav.interactive a').forEach(a => a.setAttribute('aria-current', a.hash === '#' + group))
+    q('.strip').replaceChildren(...rows.map(([file, id, title, , alt]) => {
+      const tile = document.createElement('a')
+      tile.className = 'tile'
+      tile.href = '#' + id
+      const img = document.createElement('img')
+      img.width = 2400
+      img.height = 1600
+      img.loading = 'lazy'
+      img.decoding = 'async'
+      img.src = file
+      img.alt = alt
+      tile.append(img, document.createTextNode(title))
+      return tile
+    }))
+  }
+  const [file, id, title, text, alt] = rows[idx]
+  const url = file
+  image.alt = alt
+  image.src = url
+  if (image.complete) imageStatus(image.naturalWidth > 0)
+  q('.hero').href = q('.open').href = q('.save').href = q('.save').download = url
+  q('.tag').textContent = file.endsWith('.jpg') ? 'RM Next · Photorealistic render' : 'RM Next · Assembly view'
+  q('.save').textContent = file.endsWith('.jpg') ? 'Download JPEG' : 'Download PNG'
+  q('h2').textContent = title
+  q('#description').textContent = text
+  q('#count').textContent = (idx + 1) + ' of ' + list.length
+  document.title = title + ' · ' + label + ' · 64/16 Swerve'
+  document.querySelectorAll('.tile').forEach((a,i) => a.setAttribute('aria-current', i === idx))
+}
+q('#prev').onclick = () => jump(idx - 1)
+q('#next').onclick = () => jump(idx + 1)
+q('main').addEventListener('click', e => {
+  if (e.target.closest('.strip a, .glossary a') && !e.ctrlKey && !e.metaKey && !e.shiftKey && q('.stage').getBoundingClientRect().top < 0) q('.stage').scrollIntoView()
+})
+addEventListener('keydown', e => {
+  if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return
+  if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+    e.preventDefault()
+    jump(idx + (e.key === 'ArrowRight' ? 1 : -1))
+  }
+})
+addEventListener('hashchange', show)
+show()
+</script>
+</body>
+</html>
+

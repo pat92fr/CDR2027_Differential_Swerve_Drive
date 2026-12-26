@@ -1,0 +1,120 @@
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; style-src 'unsafe-inline'; base-uri 'none'"><title>Assembly · 64/16 Swerve Module · Mars Attacks!</title><meta property="og:title" content="Assembly · 64/16 Swerve Module · Mars Attacks!"><meta property="og:type" content="article"><meta property="og:locale" content="en_GB"><meta property="og:url" content="https://pat92fr.github.io/CDR2027_Differential_Swerve_Drive/docs/interactive/reference/assembly.html"><meta property="og:image" content="https://pat92fr.github.io/CDR2027_Differential_Swerve_Drive/docs/interactive/rm-next/render-module-overview.jpg"><meta property="og:description" content="Design reference for the 64/16 differential swerve module from Mars Attacks!"><style>*{box-sizing:border-box}html{scroll-padding-top:18px}body{margin:0;color:#142936;background:#fafbf9;font:17px/1.6 "Segoe UI",Arial,sans-serif;overflow-wrap:anywhere}.wrap{max-width:1020px;width:92%;margin:auto}header{background:#102637;color:white}header .wrap,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:16px 0}header a,.back:hover{color:white}header span{font:16px Arial,sans-serif}a{color:#006969;text-decoration-thickness:1px;text-underline-offset:.2em}a:hover{color:#994113}a:focus-visible,[tabindex]:focus-visible{outline:3px solid #d97434;outline-offset:3px}nav{display:flex;gap:4px;flex-wrap:wrap;padding:14px 0}nav a{font-size:15px;text-decoration:none;padding:6px 12px;border-radius:6px;font-weight:600}nav a[aria-current],nav a:hover{background:#deedea;color:#064e51}.eyebrow{font:700 .75rem/1.5 "Segoe UI",Arial,sans-serif;color:#096967;letter-spacing:.1em;text-transform:uppercase;padding-top:1.75rem}h1,h2,h3{letter-spacing:-.03em;line-height:1.13;text-wrap:balance}h1{font-size:clamp(2rem,4vw,3rem);margin:.6rem 0 1.5rem}h2{font-size:clamp(1.6rem,3vw,2rem);margin:2.4rem 0 1.25rem;border-top:1px solid #b9d1cf;padding-top:1.6rem}h3{margin-top:1.5rem;font-size:1.35rem}.anchor{display:block;position:relative;top:2rem}p,ol,ul{max-width:82ch}li+li{margin-top:.45rem}ul,ol{padding-left:1.4em}img{max-width:100%;height:auto;vertical-align:middle;border-radius:6px}p:has(img){max-width:none}p>a>img{max-height:540px;object-fit:contain;display:block;margin:auto}pre,code{font: .92em/1.55 Consolas,monospace;background:#e8f1ef;border-radius:4px;white-space:pre-wrap;overflow-wrap:anywhere}pre{padding:1em}.terms{font-size:.875rem;background:#fff;border:1px solid #d3dddb}blockquote{margin:1em 0;padding:.1em 1.3em;background:#ecf4f3;border-left:3px solid #10827e}.scroll{overflow-x:auto;border:1px solid #cfdddb;border-radius:10px;background:white}table{border-collapse:collapse;line-height:1.45;width:100%;font-size:16px}th,td{text-align:left;padding:.8em;border-bottom:1px solid #dce5e2;vertical-align:top;overflow-wrap:normal}th{background:#e5efee;color:#124849}tbody tr:last-child td{border-bottom:0}td img{min-width:105px}.pictures table{table-layout:fixed}.pictures img{width:100%;min-width:0;max-height:350px;object-fit:contain}.pictures td,.pictures th{padding:.55rem;overflow-wrap:anywhere}footer{margin-top:3rem!important;border-top:1px solid #cad6d5;font-size:15px}@media(max-width:720px){body{font-size:16px}nav a{padding:5px 7px;font-size:14px}.eyebrow{padding-top:.7rem}.pictures td,.pictures th{font-size:14px;padding:.4rem .24rem}td,th{padding:.55rem;font-size:14px}td{min-width:95px}.pictures td{min-width:0}header .wrap{padding:10px 0}.terms{font-size:13px}}@media print{body{font-size:11pt}nav,header,footer{display:none!important}.scroll{overflow:visible}tr,img{break-inside:avoid}h2,h3{break-after:avoid}}
+</style></head><body id="top"><header><div class="wrap"><a class="back" href="../index.html">← Design reference</a><span>Mars Attacks!</span></div></header><nav class="wrap" aria-label="Documentation"><a href="readme.html">Overview</a><a href="kinematics.html">Kinematics</a><a href="parts.html">Parts</a><a href="casting.html">Casting</a><a href="assembly.html" aria-current="page">Assembly</a><a href="cad.html">CAD files</a><a href="rights.html">Credits and terms</a></nav><main class="wrap"><div class="eyebrow">64/16 Swerve Module &nbsp; / &nbsp; Assembly</div><h1 id="how-the-6416-module-goes-together">How the 64/16 module goes together</h1>
+<p><a href="readme.html">Project overview</a> · <a href="parts.html">Parts and fasteners</a> · <a href="../rm-next/gallery.html#sections">Section views</a> · <a href="../../../cad/Module-Swerve-64-16.step">Module STEP</a></p>
+<p><strong>Field tested. Endurance test ongoing.</strong> We built the module with its cast wheel and drove it under power on a robot. These notes describe our assembly order and the checks to repeat on your own parts.</p>
+<p>For a dry fit, isolate the motor supply, support the module securely and keep fingers clear of the gears. Check access to each fastener before closing a subassembly.</p>
+<p>In the STEP, X follows the axle and Z follows the steering pivot. The pinned drive bevel pinion is on +X and the idler is on −X. The two axes meet at the wheel centre. All dimensions below are nominal millimetres.</p>
+<span class="anchor" id="check-the-hub-and-axle-before-casting"></span><h2 id="1-check-the-hub-and-axle-before-casting">1. Check the hub and axle before casting</h2>
+<ol>
+<li>Match the red hub <code>I001</code> to the drive sleeve <code>I042</code>. The sleeve&#39;s square and round pilot engage from the <strong>same side</strong>. The square is 12.46 across flats and the pilot is Ø9.345. Both interfaces have zero nominal clearance. Stop if the parts bind.</li>
+<li>Offer the free sleeve <code>I004</code> to the opposite face. Check that the shoulders seat without rocking. Remove the sleeves and <a href="casting.html">cast and inspect the tread</a> before final assembly.</li>
+<li>Check the 6 × 6 × 1 aluminium tube <code>I002</code> against the actual stack. The model extends 25.10 from the wheel centre towards the idler and 32.303 towards the drive bevel, about 57.40 overall. The Ø3 transverse hole is centred 2.50 from the drive end. Mark both ends and confirm alignment with <code>I007</code> before cutting or drilling.</li>
+</ol>
+<span class="anchor" id="build-the-wheel-and-fork"></span><h2 id="2-build-the-wheel-and-fork">2. Build the wheel and fork</h2>
+<p><strong>Fit the wheel bearings and bring the fork halves together before fitting either bevel pinion.</strong> Each 6702-ZZ has a Ø15 bore and Ø21 outside diameter. The Ø21 seat opens towards the wheel and narrows to Ø19 on the outside of each fork half. The bearing must enter from the wheel side. The <a href="../assembly-sheet.png">illustrated sheet</a> shows the parts in groups for clarity.</p>
+<ol>
+<li>Put the finished wheel between the sleeves with the <strong>square socket towards +X</strong>. Slide in the tube. Seat the two wheel 6702-ZZ bearings <code>I003</code> and <code>I005</code> on their journals, centred 14 mm either side of the wheel centre in CAD.</li>
+<li>Bring the free and drive fork halves <code>I010</code> and <code>I011</code> around the bearings. Check that the wheel stays centred and can turn without either sleeve rubbing a bearing shield.</li>
+<li>Align the drive bevel pinion <code>I007</code> with the tube hole. Fit the Ø3 × 10 pin <code>I006</code>. Check that it clears the surrounding gear teeth.</li>
+<li>On the free side, dry-fit the square plug <code>I015</code> in the tube. Its 3.94 square shank has 10 mm of insertion for bonding. Check the 6700-ZZ and MR106-ZZ seats in the bell-shaped idler <code>I012</code>. The Ø6 plug journal locates the MR106. Fit cup <code>I016</code> and the M2.5 × 12 socket screw. The cup boss must bear on the inner race. The idler must spin independently of the axle.</li>
+</ol>
+<span class="anchor" id="prepare-the-crown-gears-and-motor-drives"></span><h2 id="3-prepare-the-crown-gears-and-motor-drives">3. Prepare the crown gears and motor drives</h2>
+<ul>
+<li>Attach one guide ring to the flat back of each crown gear with eight M2 × 6 socket screws. The holes are spaced by 45° on a Ø55 circle. Keep the heads below the sliding surface. Turn both bevel faces towards the wheel.</li>
+<li>Fit both gearmotors to the upper plate with three countersunk M3 × 6 screws each. Match shaft flats and transverse pin holes before inserting the Ø3 × 13.2 pins. The upper-stage pinion <code>I020</code> has an integral guide. The lower-stage pinion <code>I031</code> takes the separate aluminium bushing <code>I038</code> with its 0.6 shoulder.</li>
+<li>Seat the two motor-guide 6702-ZZ bearings and the Ø18.6 stepped motor support washers. Use one M2.5 × 12 socket screw per support. Verify that each outer race is supported and each rotating washer clears the Ø19 opening in the lower plate.</li>
+</ul>
+<span class="anchor" id="close-the-plates-and-align-the-pivot"></span><h2 id="4-close-the-plates-and-align-the-pivot">4. Close the plates and align the pivot</h2>
+<ol>
+<li>Bring both 64-tooth crown gears into mesh with the two 16-tooth bevel pinions. Align the outer teeth with their respective 21-tooth pinions. Seat the 6707-ZZ pivot and check that the fork and guide rings share the Z axis. The PLA guide rings act as plain bearings. Their smooth surfaces slide against the fork and plates. The Ø48.8 fork in the Ø49 guide ring bore and the Ø61 guide ring in the Ø61.2 plate opening each leave 0.10 mm per side when centred.</li>
+<li>Fit the four Ø5 × 20 M3 standoffs on the 51 × 63 pattern. Use M3 × 18 socket screws from above and <strong>countersunk</strong> M3 × 20 screws from below. Check thread engagement at both ends. Close gradually across opposite corners, checking for binding after each pass.</li>
+<li>Fit the fork cap with four countersunk M3 × 12 screws. Check the Ø6 × 2 magnet sits flush in its pocket. Verify magnet polarity and retention before permanent attachment.</li>
+<li>Reserve the four <strong>socket-head</strong> M3 × 20 screws and four T-nuts for mounting to a suitable support. Confirm the slot fit and that the module is secure before testing.</li>
+</ol>
+<span class="anchor" id="align-the-hall-index"></span><h2 id="5-align-the-hall-index">5. Align the Hall index</h2>
+<p>Place the OH49E in the white Hall sensor slide with its sensing face towards the fork cap. Fit the slide using two countersunk M2.5 × 10 screws. Keep leads clear of moving parts.</p>
+<p>The magnet and sensing area lie on a 14.7 mm radius. <strong>They are a quarter-turn apart in the saved pose.</strong> Rotate the fork by hand until the magnet passes under the sensor. The nominal face gap at alignment is 1.00 mm. Check the actual gap through a full turn and mark a repeatable mechanical reference. The <a href="kinematics.html#control-overview">control overview</a> explains how the crossing sets the steering reference at start-up.</p>
+<span class="anchor" id="record-the-dry-fit"></span><h2 id="6-record-the-dry-fit">6. Record the dry fit</h2>
+<p>Turn the wheel several revolutions at different steering angles. Sweep the fork through its full travel. If a tight spot appears, isolate the idler, axle stack, guide rings and motor meshes in turn before closing the plates again.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Reference table"><table>
+<thead>
+<tr>
+<th>Check</th>
+<th>Static CAD reference</th>
+<th>Your measurements</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Build ID, date and material batch</td>
+<td>—</td>
+<td></td>
+</tr>
+<tr>
+<td>Tread to each fork half</td>
+<td>0.50 mm</td>
+<td></td>
+</tr>
+<tr>
+<td>Tread to fork cap</td>
+<td>0.95 mm</td>
+<td></td>
+</tr>
+<tr>
+<td>Full tread envelope to each crown gear</td>
+<td>1.08 mm</td>
+<td></td>
+</tr>
+<tr>
+<td>Tread to upper guide ring</td>
+<td>3.01 mm</td>
+<td></td>
+</tr>
+<tr>
+<td>Radial runout and lateral wobble</td>
+<td>Measure on the finished wheel</td>
+<td></td>
+</tr>
+<tr>
+<td>Steering play and repeatability of index</td>
+<td>Measure from both directions</td>
+<td></td>
+</tr>
+<tr>
+<td>Thread engagement and rotating clearances</td>
+<td>Check all seats</td>
+<td></td>
+</tr>
+</tbody></table></div>
+<p>These distances describe selected pairs in one unloaded pose. They are too limited to establish a safe running clearance. Record the smallest observed gaps, deflection under load and any witness marks.</p>
+<h2 id="rolling-check">Rolling check</h2>
+<p>With the module secure in an appropriate manual test fixture, mark the tread and the running surface. Roll straight for several complete wheel turns without slipping. Divide the measured travel by the turn count. Repeat in reverse at the same recorded load.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Reference table"><table>
+<thead>
+<tr>
+<th>Direction</th>
+<th>Load</th>
+<th align="right">Turns</th>
+<th align="right">Travel (mm)</th>
+<th align="right">mm per turn</th>
+<th>Observations</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Forward</td>
+<td></td>
+<td align="right"></td>
+<td align="right"></td>
+<td align="right"></td>
+<td></td>
+</tr>
+<tr>
+<td>Reverse</td>
+<td></td>
+<td align="right"></td>
+<td align="right"></td>
+<td align="right"></td>
+<td></td>
+</tr>
+</tbody></table></div>
+<p>Use the measured distance per turn in the <a href="kinematics.html">speed calculation</a>. Before any powered work, define a separate test procedure with guarding, limits and a reliable stop. Choose limits appropriate to your hardware and fixture.</p>
+</main><footer class="wrap"><nav aria-label="Licences"><a href="license.html">Licences</a><a href="cc-by-4.0.html">CC BY 4.0</a><a href="cern-ohl-p-2.0.html">CERN-OHL-P-2.0</a></nav><a href="#top">Back to top ↑</a></footer></body></html>

@@ -1,0 +1,497 @@
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; style-src 'unsafe-inline'; base-uri 'none'"><title>Parts · 64/16 Swerve Module · Mars Attacks!</title><meta property="og:title" content="Parts · 64/16 Swerve Module · Mars Attacks!"><meta property="og:type" content="article"><meta property="og:locale" content="en_GB"><meta property="og:url" content="https://pat92fr.github.io/CDR2027_Differential_Swerve_Drive/docs/interactive/reference/parts.html"><meta property="og:image" content="https://pat92fr.github.io/CDR2027_Differential_Swerve_Drive/docs/interactive/rm-next/render-module-overview.jpg"><meta property="og:description" content="Design reference for the 64/16 differential swerve module from Mars Attacks!"><style>*{box-sizing:border-box}html{scroll-padding-top:18px}body{margin:0;color:#142936;background:#fafbf9;font:17px/1.6 "Segoe UI",Arial,sans-serif;overflow-wrap:anywhere}.wrap{max-width:1020px;width:92%;margin:auto}header{background:#102637;color:white}header .wrap,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:16px 0}header a,.back:hover{color:white}header span{font:16px Arial,sans-serif}a{color:#006969;text-decoration-thickness:1px;text-underline-offset:.2em}a:hover{color:#994113}a:focus-visible,[tabindex]:focus-visible{outline:3px solid #d97434;outline-offset:3px}nav{display:flex;gap:4px;flex-wrap:wrap;padding:14px 0}nav a{font-size:15px;text-decoration:none;padding:6px 12px;border-radius:6px;font-weight:600}nav a[aria-current],nav a:hover{background:#deedea;color:#064e51}.eyebrow{font:700 .75rem/1.5 "Segoe UI",Arial,sans-serif;color:#096967;letter-spacing:.1em;text-transform:uppercase;padding-top:1.75rem}h1,h2,h3{letter-spacing:-.03em;line-height:1.13;text-wrap:balance}h1{font-size:clamp(2rem,4vw,3rem);margin:.6rem 0 1.5rem}h2{font-size:clamp(1.6rem,3vw,2rem);margin:2.4rem 0 1.25rem;border-top:1px solid #b9d1cf;padding-top:1.6rem}h3{margin-top:1.5rem;font-size:1.35rem}.anchor{display:block;position:relative;top:2rem}p,ol,ul{max-width:82ch}li+li{margin-top:.45rem}ul,ol{padding-left:1.4em}img{max-width:100%;height:auto;vertical-align:middle;border-radius:6px}p:has(img){max-width:none}p>a>img{max-height:540px;object-fit:contain;display:block;margin:auto}pre,code{font: .92em/1.55 Consolas,monospace;background:#e8f1ef;border-radius:4px;white-space:pre-wrap;overflow-wrap:anywhere}pre{padding:1em}.terms{font-size:.875rem;background:#fff;border:1px solid #d3dddb}blockquote{margin:1em 0;padding:.1em 1.3em;background:#ecf4f3;border-left:3px solid #10827e}.scroll{overflow-x:auto;border:1px solid #cfdddb;border-radius:10px;background:white}table{border-collapse:collapse;line-height:1.45;width:100%;font-size:16px}th,td{text-align:left;padding:.8em;border-bottom:1px solid #dce5e2;vertical-align:top;overflow-wrap:normal}th{background:#e5efee;color:#124849}tbody tr:last-child td{border-bottom:0}td img{min-width:105px}.pictures table{table-layout:fixed}.pictures img{width:100%;min-width:0;max-height:350px;object-fit:contain}.pictures td,.pictures th{padding:.55rem;overflow-wrap:anywhere}footer{margin-top:3rem!important;border-top:1px solid #cad6d5;font-size:15px}@media(max-width:720px){body{font-size:16px}nav a{padding:5px 7px;font-size:14px}.eyebrow{padding-top:.7rem}.pictures td,.pictures th{font-size:14px;padding:.4rem .24rem}td,th{padding:.55rem;font-size:14px}td{min-width:95px}.pictures td{min-width:0}header .wrap{padding:10px 0}.terms{font-size:13px}}@media print{body{font-size:11pt}nav,header,footer{display:none!important}.scroll{overflow:visible}tr,img{break-inside:avoid}h2,h3{break-after:avoid}}
+</style></head><body id="top"><header><div class="wrap"><a class="back" href="../index.html">← Design reference</a><span>Mars Attacks!</span></div></header><nav class="wrap" aria-label="Documentation"><a href="readme.html">Overview</a><a href="kinematics.html">Kinematics</a><a href="parts.html" aria-current="page">Parts</a><a href="casting.html">Casting</a><a href="assembly.html">Assembly</a><a href="cad.html">CAD files</a><a href="rights.html">Credits and terms</a></nav><main class="wrap"><div class="eyebrow">64/16 Swerve Module &nbsp; / &nbsp; Parts</div><h1 id="bill-of-materials">Bill of materials</h1>
+<p><a href="readme.html">Project overview</a> · <a href="../../parts.csv">Parts spreadsheet (CSV)</a> · <a href="../../../cad/Module-Swerve-64-16.step">Assembly STEP</a> · <a href="cad.html">Mould files</a></p>
+<p>This list describes our 64/16 module, the electronics that drive it and the separate mould for the tread. The <a href="cad.html#module">CAD guide</a> explains how to extract individual parts from the assembly STEP. Only the hub and tooling have separate fabrication files.</p>
+<h2 id="what-we-use">What we use</h2>
+<p>We recommend toughened PLA, sold as <strong>PLA+, PLA Pro or Tough PLA</strong>. We use <strong>5 walls (perimeters)</strong> with <strong>50% infill</strong> for crown gears, pinions and the wheel hub, and <strong>20% infill</strong> for the other printed module parts, including the fork, plates, sleeves and guide rings. Layer height and print orientation depend on your printer and workshop. The material names below follow the CAD model.</p>
+<p>Colours distinguish parts in the illustrations. The workshop photographs show a red mould, while the CAD views use turquoise. The fork colour in the table describes the model.</p>
+<h2 id="reading-the-counts">Reading the counts</h2>
+<p>One module contains <strong>91 CAD occurrences</strong>, including <strong>43 screws</strong> and <strong>seven bearings</strong>. The quantity column counts placed parts. It excludes spare parts and pack sizes. All dimensions are in millimetres. Bearing sizes are bore × outside diameter × width.</p>
+<ul>
+<li>Start with <strong>two complete gearmotors</strong>. Confirm which shafts and pins are included before ordering extras.</li>
+<li>Make the hub once. It goes into the mould and stays in the finished wheel. Buy the two-part material for the tread separately.</li>
+<li>The mould has its own five screws. Keep them separate from the module fasteners.</li>
+<li>Use the <code>I</code> numbers to find components in the STEP. The CSV lists every module occurrence explicitly. Its <strong>Additional quantity</strong> column counts electronics outside the CAD model.</li>
+</ul>
+<h2 id="wheel-and-axle">Wheel and axle</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="Reference table"><table>
+<thead>
+<tr>
+<th align="right">Qty</th>
+<th>Item</th>
+<th>Supply</th>
+<th>STEP IDs</th>
+<th>Details</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="right">1</td>
+<td>Red PLA hub</td>
+<td>Make</td>
+<td>I001</td>
+<td>T61 wheel design with twelve anchors. The hub stays in the wheel.</td>
+</tr>
+<tr>
+<td align="right">1</td>
+<td>White polyurethane tread</td>
+<td>Cast</td>
+<td>I091</td>
+<td>VytaFlex 50, cast directly around I001.</td>
+</tr>
+<tr>
+<td align="right">1</td>
+<td>Aluminium square tube</td>
+<td>Cut</td>
+<td>I002</td>
+<td>6 × 6 × 1 wall section, about 57.40 long. Check pin position before cutting.</td>
+</tr>
+<tr>
+<td align="right">1</td>
+<td>Drive sleeve</td>
+<td>Make</td>
+<td>I042</td>
+<td>PLA, 12.46 square and Ø9.345 pilot.</td>
+</tr>
+<tr>
+<td align="right">1</td>
+<td>Free-side sleeve</td>
+<td>Make</td>
+<td>I004</td>
+<td>PLA, 4.38 shoulder.</td>
+</tr>
+<tr>
+<td align="right">1</td>
+<td>Ø3 × 10 pin</td>
+<td>Source</td>
+<td>I006</td>
+<td>Locks the drive bevel pinion to the tube.</td>
+</tr>
+<tr>
+<td align="right">1</td>
+<td>16-tooth drive bevel pinion</td>
+<td>Make</td>
+<td>I007</td>
+<td>Module 1, pinned to the axle.</td>
+</tr>
+<tr>
+<td align="right">1</td>
+<td>16-tooth idler bevel pinion</td>
+<td>Make</td>
+<td>I012</td>
+<td>Module 1, bell-shaped body on two bearings.</td>
+</tr>
+<tr>
+<td align="right">1</td>
+<td>Square end plug</td>
+<td>Make</td>
+<td>I015</td>
+<td>3.94 square shank, Ø6 journal, M2.5 thread.</td>
+</tr>
+<tr>
+<td align="right">1</td>
+<td>Idler retaining cup</td>
+<td>Make</td>
+<td>I016</td>
+<td>Ø9.7 × 3.3, stepped for the MR106 inner race.</td>
+</tr>
+</tbody></table></div>
+<h2 id="gears-and-motors">Gears and motors</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="Reference table"><table>
+<thead>
+<tr>
+<th align="right">Qty</th>
+<th>Item</th>
+<th>Supply</th>
+<th>STEP IDs</th>
+<th>Details</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="right">2</td>
+<td>DJI M2006 P36 gearmotor</td>
+<td>Source</td>
+<td>I021, I026</td>
+<td>One drives each crown gear. Confirm the supplied shaft and pin arrangement.</td>
+</tr>
+<tr>
+<td align="right">2</td>
+<td>Ø6 gearbox output shaft</td>
+<td>Check kit</td>
+<td>I022, I027</td>
+<td>Two shafts shown separately. Count once with the gearmotors if supplied.</td>
+</tr>
+<tr>
+<td align="right">2</td>
+<td>Ø3 × 13.2 pin</td>
+<td>Source</td>
+<td>I032, I033</td>
+<td>One per gearbox output. Check kit contents first.</td>
+</tr>
+<tr>
+<td align="right">1</td>
+<td>Upper 21-tooth pinion</td>
+<td>Make</td>
+<td>I020</td>
+<td>PLA with integral guide journal, 8 mm tooth face.</td>
+</tr>
+<tr>
+<td align="right">1</td>
+<td>Lower 21-tooth pinion</td>
+<td>Make</td>
+<td>I031</td>
+<td>PLA with separate guide I038, 8 mm tooth face.</td>
+</tr>
+<tr>
+<td align="right">1</td>
+<td>Lower motor guide bushing</td>
+<td>Make</td>
+<td>I038</td>
+<td>Aluminium, Ø15 journal and 0.6 shoulder.</td>
+</tr>
+<tr>
+<td align="right">2</td>
+<td>Stepped motor support washer</td>
+<td>Make</td>
+<td>I036, I039</td>
+<td>Ø18.6, recessed for the M2.5 screw head.</td>
+</tr>
+<tr>
+<td align="right">2</td>
+<td>64-tooth compound crown gear</td>
+<td>Make</td>
+<td>I008, I009</td>
+<td>PLA, helical outer teeth and bevel face on one part.</td>
+</tr>
+<tr>
+<td align="right">2</td>
+<td>Guide ring</td>
+<td>Make</td>
+<td>I057, I066</td>
+<td>PLA, Ø49 bore × Ø61 outside × 6 thick. One per crown gear.</td>
+</tr>
+</tbody></table></div>
+<h2 id="bearings">Bearings</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="Reference table"><table>
+<thead>
+<tr>
+<th align="right">Qty</th>
+<th>Item</th>
+<th>Supply</th>
+<th>STEP IDs</th>
+<th>Details</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="right">4</td>
+<td>6702-ZZ</td>
+<td>Source</td>
+<td>I003, I005, I034, I035</td>
+<td>15 × 21 × 4. Two on the axle, two under the motor pinions.</td>
+</tr>
+<tr>
+<td align="right">1</td>
+<td>6700-ZZ</td>
+<td>Source</td>
+<td>I013</td>
+<td>10 × 15 × 4, idler.</td>
+</tr>
+<tr>
+<td align="right">1</td>
+<td>MR106-ZZ</td>
+<td>Source</td>
+<td>I014</td>
+<td>6 × 10 × 3, idler.</td>
+</tr>
+<tr>
+<td align="right">1</td>
+<td>6707-ZZ</td>
+<td>Source</td>
+<td>I041</td>
+<td>35 × 44 × 5, upper fork pivot.</td>
+</tr>
+</tbody></table></div>
+<h2 id="structure-and-index">Structure and index</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="Reference table"><table>
+<thead>
+<tr>
+<th align="right">Qty</th>
+<th>Item</th>
+<th>Supply</th>
+<th>STEP IDs</th>
+<th>Details</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="right">2</td>
+<td>Fork halves</td>
+<td>Make</td>
+<td>I010, I011</td>
+<td>One free side and one drive side, shown in black PLA in CAD.</td>
+</tr>
+<tr>
+<td align="right">1</td>
+<td>Lower plate</td>
+<td>Make</td>
+<td>I018</td>
+<td>Includes the 3 mm floor and lower guide opening.</td>
+</tr>
+<tr>
+<td align="right">1</td>
+<td>Upper plate</td>
+<td>Make</td>
+<td>I019</td>
+<td>Carries the motors and pivot.</td>
+</tr>
+<tr>
+<td align="right">4</td>
+<td>M3 female–female standoff</td>
+<td>Source</td>
+<td>I079–I082</td>
+<td>Aluminium Ø5 × 20. Check thread depth at both ends.</td>
+</tr>
+<tr>
+<td align="right">1</td>
+<td>Fork cap</td>
+<td>Make</td>
+<td>I043</td>
+<td>Ø38 × 2.425, with magnet pocket.</td>
+</tr>
+<tr>
+<td align="right">1</td>
+<td>Neodymium disc magnet</td>
+<td>Source</td>
+<td>I044</td>
+<td>Ø6 × 2, steering index.</td>
+</tr>
+<tr>
+<td align="right">1</td>
+<td>Hall sensor slide</td>
+<td>Make</td>
+<td>I045</td>
+<td>White PLA.</td>
+</tr>
+<tr>
+<td align="right">1</td>
+<td>OH49E Hall sensor</td>
+<td>Source</td>
+<td>I046</td>
+<td>Sensitive face towards the fork cap.</td>
+</tr>
+<tr>
+<td align="right">4</td>
+<td>MakerBeam M3 T-nut</td>
+<td>Source</td>
+<td>I084, I086, I088, I090</td>
+<td>Reference 106096, CAD model 101619. Check the mating slot.</td>
+</tr>
+</tbody></table></div>
+<h2 id="screws">Screws</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="Reference table"><table>
+<thead>
+<tr>
+<th align="right">Qty</th>
+<th>Item</th>
+<th>Supply</th>
+<th>STEP IDs</th>
+<th>Details</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="right">16</td>
+<td>ISO 4762 socket head M2 × 6</td>
+<td>Source</td>
+<td>I058–I065, I067–I074</td>
+<td>Eight per guide ring.</td>
+</tr>
+<tr>
+<td align="right">3</td>
+<td>ISO 4762 socket head M2.5 × 12</td>
+<td>Source</td>
+<td>I017, I037, I040</td>
+<td>One idler retainer and two motor supports.</td>
+</tr>
+<tr>
+<td align="right">4</td>
+<td>ISO 4762 socket head M3 × 18</td>
+<td>Source</td>
+<td>I049–I052</td>
+<td>Standoffs from above.</td>
+</tr>
+<tr>
+<td align="right">4</td>
+<td>ISO 4762 socket head M3 × 20</td>
+<td>Source</td>
+<td>I083, I085, I087, I089</td>
+<td>Mounting screws into the T-nuts.</td>
+</tr>
+<tr>
+<td align="right">2</td>
+<td>ISO 10642 countersunk M2.5 × 10</td>
+<td>Source</td>
+<td>I047, I048</td>
+<td>Hall sensor slide.</td>
+</tr>
+<tr>
+<td align="right">6</td>
+<td>ISO 10642 countersunk M3 × 6</td>
+<td>Source</td>
+<td>I023–I025, I028–I030</td>
+<td>Three per motor.</td>
+</tr>
+<tr>
+<td align="right">4</td>
+<td>ISO 10642 countersunk M3 × 12</td>
+<td>Source</td>
+<td>I053–I056</td>
+<td>Fork cap.</td>
+</tr>
+<tr>
+<td align="right">4</td>
+<td>ISO 10642 countersunk M3 × 20</td>
+<td>Source</td>
+<td>I075–I078</td>
+<td>Standoffs from below.</td>
+</tr>
+</tbody></table></div>
+<h2 id="electronics">Electronics</h2>
+<p>Allow for the following in addition to the <strong>91 module occurrences</strong>. The gearmotors and OH49E sensor are already counted above. The two C610 controllers are included in the team&#39;s approximate 500 g mass for one module.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Reference table"><table>
+<thead>
+<tr>
+<th align="right">Qty</th>
+<th>Item</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="right">2</td>
+<td>DJI RoboMaster C610 motor controller</td>
+<td>One per M2006 P36 gearmotor.</td>
+</tr>
+<tr>
+<td align="right">1</td>
+<td>CAN-capable control board</td>
+<td>For the two controllers. A board can be shared across modules.</td>
+</tr>
+</tbody></table></div>
+<p>See the <a href="kinematics.html#control-overview">control overview</a> for CAN feedback and steering zero, and <a href="https://www.robomaster.com/en-US/products/components/detail/1277">DJI’s M2006 P36 specifications</a> for the motor and controller pairing.</p>
+<h2 id="one-open-mould">One open mould</h2>
+<p>The saved tooling layout contains <strong>18 occurrences</strong>. There are 13 pieces of reusable tooling, the hub and tread already counted above, and three vessels. The vessel sizes describe the CAD layout. See <a href="casting.html">casting and safety</a> before selecting containers or measuring a batch.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Reference table"><table>
+<thead>
+<tr>
+<th align="right">Qty</th>
+<th>Item</th>
+<th>Supply</th>
+<th>Details</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="right">1</td>
+<td>Base with integral locator</td>
+<td>Make</td>
+<td>PolySmooth smoothed with isopropyl alcohol or waxed PLA. Five Ø2.7 bores.</td>
+</tr>
+<tr>
+<td align="right">1</td>
+<td>Upper ring</td>
+<td>Make</td>
+<td>PolySmooth smoothed with isopropyl alcohol or waxed PLA. Four Ø3.3 corner holes.</td>
+</tr>
+<tr>
+<td align="right">1</td>
+<td>Clamping washer</td>
+<td>Make or source</td>
+<td>Ø20 outside × Ø3.4 bore × 3 thick, under the central nut.</td>
+</tr>
+<tr>
+<td align="right">5</td>
+<td>ISO 4762 socket head M3 × 25</td>
+<td>Source</td>
+<td>Four corners and one central screw, inserted from below.</td>
+</tr>
+<tr>
+<td align="right">5</td>
+<td>M3 knurled nut</td>
+<td>Source</td>
+<td>Ø8 × 4 in the model.</td>
+</tr>
+<tr>
+<td align="right">1</td>
+<td>Red hub</td>
+<td>Shared</td>
+<td>Use module I001 for this pour.</td>
+</tr>
+<tr>
+<td align="right">1</td>
+<td>Tread</td>
+<td>Shared</td>
+<td>The output of this pour is module I091.</td>
+</tr>
+<tr>
+<td align="right">2</td>
+<td>Measuring cups</td>
+<td>Workshop</td>
+<td>Separate A and B. Modelled marks at 12.405 mL each. Use verified measuring equipment.</td>
+</tr>
+<tr>
+<td align="right">1</td>
+<td>Mixing cup</td>
+<td>Workshop</td>
+<td>Ø50 with pouring lip in the model. Use a clean, dry and compatible vessel.</td>
+</tr>
+</tbody></table></div>
+<p><strong>Optional locator gauge.</strong> Make one <a href="../../../cad/wheel/Locator-gauge.stl">locator gauge</a> if needed. It sits outside the mould count.</p>
+<h2 id="illustrated-glossary">Illustrated glossary</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="Reference table"><table>
+<thead>
+<tr>
+<th>Wheel</th>
+<th>Transmission</th>
+<th>Tooling</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="../field-photos/wheel-socket.jpg"><img decoding="async" loading="lazy" src="../field-photos/wheel-socket-thumb.jpg" alt="Square socket and twelve anchors in the red hub"></a></td>
+<td><a href="../field-photos/gear-stack.jpg"><img decoding="async" loading="lazy" src="../field-photos/gear-stack-thumb.jpg" alt="Bevel pinion between the upper and lower crown gears"></a></td>
+<td><a href="../field-photos/mould-parts.jpg"><img decoding="async" loading="lazy" src="../field-photos/mould-parts-thumb.jpg" alt="Mould base and upper ring beside the finished wheel"></a></td>
+</tr>
+<tr>
+<td>The <strong>hub</strong> is the rigid wheel centre. The <strong>tread</strong> is the cast polyurethane running surface.</td>
+<td>Each <strong>crown gear</strong> carries outer and bevel teeth. Its <strong>guide ring</strong> acts as a plain bearing.</td>
+<td>The base centres the hub. The <strong>locator gauge</strong> is a separate piece for checking this fit.</td>
+</tr>
+</tbody></table></div>
+<p>Use the <a href="../rm-next/gallery.html#sections">section views</a> and STEP IDs to locate the other parts.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Reference table"><table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Function</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Upper and lower plates · I019, I018</td>
+<td>The upper plate supports the motors. The lower plate guides the lower crown gear.</td>
+</tr>
+<tr>
+<td>Standoffs · I079–I082</td>
+<td>Threaded supports that set the distance between the plates.</td>
+</tr>
+<tr>
+<td>Fork cap · I043</td>
+<td>Closes the fork pivot and carries the steering magnet.</td>
+</tr>
+<tr>
+<td>Hall sensor slide · I045</td>
+<td>Positions the OH49E over the magnet’s path.</td>
+</tr>
+<tr>
+<td>Stepped motor support washer · I036, I039</td>
+<td>Seats against the inner race of a motor guide bearing and recesses the screw head.</td>
+</tr>
+</tbody></table></div>
+<h2 id="workshop-supplies">Workshop supplies</h2>
+<p>Allow for a suitable support and matching extrusion, wiring, sensor mounting material, a compatible retention method for the plug and magnet, and measuring tools. For casting, add the chemical protective equipment, compatible mould preparation products, clean mixing tools and waste containers specified for the process. Quantities depend on your setup.</p>
+<p>Confirm the <a href="assembly.html">assembly fits</a> before committing to a batch. Screw lengths describe the saved design. Check actual head seats, thread engagement and blind-hole depths on the parts in hand.</p>
+</main><footer class="wrap"><nav aria-label="Licences"><a href="license.html">Licences</a><a href="cc-by-4.0.html">CC BY 4.0</a><a href="cern-ohl-p-2.0.html">CERN-OHL-P-2.0</a></nav><a href="#top">Back to top ↑</a></footer></body></html>
