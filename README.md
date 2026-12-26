@@ -102,7 +102,7 @@ A [CAN-capable control board and two C610 controllers](docs/parts.md#electronics
 
 ### What we use
 
-The [assembly STEP](cad/Module-Swerve-64-16.step) contains **91 occurrences** in one static pose. Only the hub and mould tooling have separate fabrication files. [Extract the remaining custom parts from the assembly](cad/README.md#module), including the fork halves, plates, gears, sleeves and guide rings.
+The [assembly STEP](cad/Module-Swerve-64-16.step) contains **91 occurrences** in one static pose. Download the [individual STEP and STL files](cad/Swerve-64-16-parts.zip) with the [bill of materials](cad/parts/BOM.csv). The archive includes 19 printable designs for 22 pieces, plus fabrication, hardware reference and tooling files.
 
 We recommend toughened PLA, sold as **PLA+, PLA Pro or Tough PLA**. We use **5 walls (perimeters)** and **50% infill** for the crown gears, pinions and hub, with **20% infill** for the other printed module parts. Choose layer height and orientation for your printer.
 

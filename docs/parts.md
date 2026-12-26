@@ -2,7 +2,7 @@
 
 [Project overview](../README.md) · [Parts spreadsheet (CSV)](parts.csv) · [Assembly STEP](../cad/Module-Swerve-64-16.step) · [Mould files](../cad/README.md)
 
-This list describes our 64/16 module, the electronics that drive it and the separate mould for the tread. The [CAD guide](../cad/README.md#module) explains how to extract individual parts from the assembly STEP. Only the hub and tooling have separate fabrication files.
+This list describes our 64/16 module, the electronics that drive it and the separate mould for the tread. The [CAD guide](../cad/README.md#module) explains how to extract individual parts from the assembly STEP. Download the [individual STEP and STL files](../cad/Swerve-64-16-parts.zip) with the [bill of materials](../cad/parts/BOM.csv). The archive includes 19 printable designs for 22 pieces, plus fabrication, hardware reference and tooling files.
 
 ## What we use
 
@@ -43,7 +43,7 @@ One module contains **91 CAD occurrences**, including **43 screws** and **seven 
 | 2 | Ø3 × 13.2 pin | Source | I032, I033 | One per gearbox output. Check kit contents first. |
 | 1 | Upper 21-tooth pinion | Make | I020 | PLA with integral guide journal, 8 mm tooth face. |
 | 1 | Lower 21-tooth pinion | Make | I031 | PLA with separate guide I038, 8 mm tooth face. |
-| 1 | Lower motor guide bushing | Make | I038 | Aluminium, Ø15 journal and 0.6 shoulder. |
+| 1 | Lower motor guide bushing | Make | I038 | Printed PLA, Ø15 journal and 0.6 shoulder. |
 | 2 | Stepped motor support washer | Make | I036, I039 | Ø18.6, recessed for the M2.5 screw head. |
 | 2 | 64-tooth compound crown gear | Make | I008, I009 | PLA, helical outer teeth and bevel face on one part. |
 | 2 | Guide ring | Make | I057, I066 | PLA, Ø49 bore × Ø61 outside × 6 thick. One per crown gear. |

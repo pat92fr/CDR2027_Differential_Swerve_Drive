@@ -479,7 +479,50 @@ header nav .example-direct:hover{background:#b4f1e8}
 #motion~.two{margin-top:22px}
 @media print{#motion .motion-cut{display:none!important}}
 
-</style></head>
+</style><style>
+#files .downloads{
+font-size:15px;line-height:1.45;margin:22px 0;
+.file-actions,.dl-tools{display:flex;align-items:center;gap:10px;flex-wrap:wrap} .heading{justify-content:space-between;margin-bottom:20px}h3{font:700 12px Consolas,monospace;text-transform:uppercase;letter-spacing:1.4px;color:#00766e}a{color:#006e69;font-weight:600}button,a{touch-action:manipulation}button,.file-actions a{cursor:pointer;font:600 14px "Segoe UI";color:#15364b;padding:9px 13px;border:1px solid #c9dade;border-radius:8px;background:white;text-decoration:none}
+.file-actions a:first-child{background:#112e40;color:white}
+.file-actions a:nth-child(2){background:#00776f;color:white}
+.file-actions a:hover,button:hover{filter:brightness(.93)}
+.dl-layout{display:grid;grid-template-columns:minmax(292px,1fr) minmax(0,1.8fr) minmax(292px,1fr);gap:14px;align-items:start}section,.dl-viewer{background:white;border:1px solid #d6e2e5;border-radius:14px;overflow:hidden}h3{margin:0;padding:16px 13px;background:#edf3f4}
+.dl-part{display:flex;align-items:center;gap:5px;border-top:1px solid #e6edef;min-height:51px;padding:4px 10px;cursor:pointer}
+.dl-part button{border:0;background:transparent;flex:1;text-align:left;padding:3px 0;font-size:14px;line-height:1.25;color:inherit}
+.dl-part a{font:700 12px Consolas;padding:7px 5px;text-decoration:none;border:1px solid #d1e5e2;border-radius:6px}
+.dl-part a:hover{background:#006c67;color:white}
+.dl-part.on{box-shadow:inset 4px 0 #e18a16;background:#fff0d0}
+.dl-part span{font:12px Consolas;color:#5a737f}
+.dl-viewer{position:relative;align-self:stretch;background:radial-gradient(ellipse,#fff,#e6eff1);display:flex;flex-direction:column;min-height:530px}
+.dl-tools{justify-content:center;gap:6px;padding:12px 0 0}
+.dl-tools button{padding:7px 11px}
+.dl-stage{position:relative;flex:1}canvas{position:absolute;width:100%;height:100%;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}#status{text-align:center;font-size:14px;color:#2d4d5e;min-height:34px;padding:0 6px 10px}p{margin:5px 0;color:#405b67}
+.dl-notes{padding:13px 15px;margin-top:16px;background:white;border-radius:10px;border:1px solid #d6e2e5;font-size:14px}footer{margin-top:14px;color:#516b76;font-size:13px}footer a{margin-left:auto}button:focus-visible,a:focus-visible{outline:3px solid #da8714;outline-offset:-2px}
+@media(max-width:1080px){.dl-layout{grid-template-columns:1fr 1fr}
+.dl-viewer{grid-row:1;grid-column:1/-1;min-height:0;height:47vh}
+.dl-part.on{outline:1px solid #ffbd52;outline-offset:-1px}}
+@media(max-width:650px){.dl-layout{grid-template-columns:1fr;gap:8px}
+.dl-viewer{height:42vh;min-height:270px;position:sticky;top:60px;z-index:2}
+.file-actions a{font-size:13px;padding:8px}
+.dl-part{min-height:46px}
+.dl-part a{padding:9px}
+.dl-tools{padding-top:6px}#status{font-size:13px}
+.dl-tools button{padding:5px 9px}}
+.dl-toolbox{margin-top:14px}
+.dl-toolgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:18px}
+.dl-toolgrid .dl-part{cursor:auto;min-height:44px}
+.dl-toolgrid b{flex:1;font-size:14px}
+.dl-toolbox p{padding:10px 14px;font-size:14px}@media(max-width:850px){.dl-toolgrid{grid-template-columns:1fr}}@media(max-width:430px){.dl-toolgrid span{max-width:72px}}
+.file-actions{margin:0 0 18px}
+h3{font-size:13px;font-weight:700;line-height:1.35;letter-spacing:.07em}
+.dl-part a{font-size:13px}
+.dl-part button{font-weight:600}
+canvas{inset:0;max-width:none}
+@media(max-width:1080px){.dl-viewer{position:sticky;top:64px;z-index:2}.dl-part{scroll-margin-top:calc(47vh + 75px)}}
+@media print{.dl-viewer{display:none}.dl-layout{grid-template-columns:1fr 1fr}}
+}
+</style>
+</head>
 <body id="home">
 <header><div class="wrap"><a class="brand" href="#home"><span class="brandmark" aria-hidden="true"></span>Mars Attacks!</a>
 <button class="menu" aria-label="Contents" aria-controls="rubriques" aria-expanded="false">☰</button><nav id="rubriques" aria-label="Guide"><a class="v-direct" href="#module-3d">Module in 3D</a><a href="#differential">How it works</a><a class="example-direct" href="#integration-examples">Integration examples</a><a href="#renders">Renders</a><a href="#photos">Photos</a><a href="#sections">Sections</a><a href="#casting">Casting</a><a href="#parts">Parts</a><a href="#assembly">Assembly</a><a href="#files">Files</a></nav>
@@ -809,7 +852,7 @@ header nav .example-direct:hover{background:#b4f1e8}
 <section class="section pale" id="parts"><div class="wrap"><div class="kicker">05 &nbsp; Bill of materials</div><h2>Parts for one module</h2><p class="sub">The 64/16 Swerve Module has 91 occurrences in CAD, including 43 screws. The two gearbox output shafts are modelled separately from the motors. The mould and electronics are counted separately. Colours in the CAD model identify parts and may differ from workshop photographs.</p><div class="shortcuts"><a href="reference/parts.html">Detailed bill of materials ↗</a><a href="../parts.csv" download>Parts list · CSV ↓</a></div>
 <div class="sheet"><table><thead><tr><th>Assembly</th><th>Parts and quantities</th><th>What to check</th></tr></thead><tbody>
 <tr><td>Motors</td><td>2 DJI M2006 P36 gearmotors with their output shafts, 2 pins Ø3 × 13.2 mm.</td><td>Check the orientation of the shaft flats and pins.</td></tr>
-<tr><td>Crown gear drive</td><td>1 upper and 1 lower 21-tooth pinion, 2 crown gears with 64 teeth each, 2 guide rings Ø49/61 × 6 mm, 1 lower motor guide bushing Ø15 mm and 2 stepped motor support washers.</td><td>The two 21-tooth pinions differ. Identify the lower one before assembly.</td></tr>
+<tr><td>Crown gear drive</td><td>1 upper and 1 lower 21-tooth pinion, 2 crown gears with 64 teeth each, 2 guide rings Ø49/61 × 6 mm, 1 printed PLA lower motor guide bushing Ø15 mm and 2 stepped motor support washers.</td><td>The two 21-tooth pinions differ. Identify the lower one before assembly.</td></tr>
 <tr><td>Bevel gears</td><td>1 axle-mounted 16-tooth pinion, 1 bell-shaped 16-tooth idler pinion, 1 pin Ø3 × 10 mm, 1 square plug and 1 retaining cup.</td><td>The idler pinion should turn freely on its bearings.</td></tr>
 <tr><td>Wheel and axle</td><td>1 red PLA hub, 1 VytaFlex 50 tread shown in white, 1 square aluminium tube 6 × 6 × 1 mm and 2 different sleeves.</td><td>Calculated tube length ≈ 57.40 mm, including 25.10 mm on the free side. Check the length before cutting.</td></tr>
 <tr><td>Structure</td><td>2 fork halves, 1 fork cap, 1 lower plate, 1 upper plate and 4 standoffs Ø5 × 20 mm tapped M3.</td><td>The integral base of the lower plate supports the motor shaft bearings.</td></tr>
@@ -831,7 +874,7 @@ header nav .example-direct:hover{background:#b4f1e8}
 <li><b>Prepare the bearing surfaces</b><p>Deburr the parts and check the seating surfaces. Fit a guide ring to the back of each crown gear with eight M2 × 6 socket head cap screws. Check that no screw heads protrude.</p></li>
 <li><b>Fit the wheel axle</b><p>Secure the drive pinion to the square tube with the Ø3 × 10 mm cross pin. Fit a 6702 bearing into each fork half from the wheel side. Pass the tube through the drive-side fork half. Fit the drive sleeve into the square hub socket and the free sleeve on the round side. Slide the wheel and sleeves onto the tube, then close the fork with the free half.</p></li>
 <li><b>Fit the idler pinion</b><p>On the free side, fit the 6700 and MR106 bearings to the idler pinion. Offer up the square plug, retaining cup and M2.5 × 12 socket head cap screw. Check that the idler turns freely.</p></li>
-<li><b>Fit the motors to the upper plate</b><p>Use three M3 × 6 countersunk screws per motor. Engage each 21-tooth pinion with its locating pin. Fit the Ø15 mm lower motor guide bushing to the lower pinion only.</p></li>
+<li><b>Fit the motors to the upper plate</b><p>Use three M3 × 6 countersunk screws per motor. Engage each 21-tooth pinion with its locating pin. Fit the Ø15 mm PLA lower motor guide bushing to the lower pinion only.</p></li>
 <li><b>Bring the gear stages together</b><p>Face the bevel teeth of both crown gears towards the wheel. Fit the 6707 pivot bearing, the two 6702 motor shaft bearings, the stepped motor support washers and the motor support screws. Tighten the plates gradually against the four standoffs. Use countersunk screws underneath and keep the four M3 × 20 socket head cap screws for the T-nuts.</p></li>
 <li><b>Align the Hall index</b><p>Fit the fork cap above the 6707 pivot bearing and its magnet. Point the active face of the OH49E towards the cap. Turn the fork by hand and check that the magnet passes under the sensor.</p></li></ol>
 <div class="rail"><figure><div class="window"><img src="illustrations/wheel-axle.png" alt="Wheel axle with the idler pinion on the left and the drive pinion on the right"></div><figcaption>The idler on the left follows the crown gears. The pinned drive pinion on the right turns the tube.</figcaption></figure>
@@ -845,8 +888,45 @@ header nav .example-direct:hover{background:#b4f1e8}
 <label><input type="checkbox"><span>Rolling distance per revolution has been measured by rolling the wheel several turns without slipping and dividing the distance by the number of turns.</span></label>
 <div class="inline"><small class="note">Selections reset when you reload the page.</small><a href="assembly-sheet.png">Assembly sheet ↗</a><button class="btn ink" id="print">Print bench checks</button></div></div>
 </div></section>
-<section class="section" id="files"><div class="wrap"><div class="kicker">07 &nbsp; Files</div><h2>3D model and fabrication files</h2><p class="sub">Use the 3D viewer to explore the assembly and the STEP file to inspect the design surfaces. The STEP model uses millimetres. Embedded glTF models use metres. Extract the crown gears, fork halves, plates, pinions, sleeves and other custom module parts from the assembly STEP as described in <a href="reference/cad.html">CAD files and orientation</a>.</p>
-<div class="trio"><article class="card"><div class="key">01 / STEP</div><h3>Complete module</h3><p>The static assembly includes the VytaFlex 50 wheel. It contains 91 occurrences and 101 solids.</p><p><a class="btn ink step-file" href="../../cad/Module-Swerve-64-16.step" download>Download STEP ↓</a></p></article><article class="card"><div class="key">02 / STL</div><h3>Parts and tooling</h3><p>STL files for the <a href="../../cad/wheel/T61-hub.stl" download>hub</a>, <a href="../../cad/wheel/Mould-base.stl" download>mould base</a>, <a href="../../cad/wheel/Mould-upper-ring.stl" download>upper ring</a> and <a href="../../cad/wheel/Locator-gauge.stl" download>locator gauge</a>.</p><p>STEP files for the <a href="../../cad/wheel/T61-hub.step" download>hub</a> and <a href="../../cad/wheel/Clamping-washer.step" download>clamping washer</a>.</p></article><article class="card"><div class="key">03 / Printing</div><h3>What we use</h3><p>We recommend toughened PLA, sold as PLA+, PLA Pro or Tough PLA. We use 5 walls and 50% infill for crown gears, pinions and the hub. Other module parts use 5 walls and 20% infill.</p><p>Choose layer height, orientation and other settings for your printer. No slicer profiles are supplied.</p></article></div>
+<section class="section" id="files"><div class="wrap"><div class="kicker">07 &nbsp; Files</div><h2>3D model and fabrication files</h2><p class="sub">Explore the assembled module or isolate the 22 printed pieces. Select a part in the model or the lists to see its matching files. The assembly STEP contains 91 occurrences and 101 solids. All CAD dimensions are in millimetres.</p>
+<div class="downloads">
+<div class="file-actions"><a href="../../cad/Module-Swerve-64-16.step" download>Assembly STEP · 43.9 MB ↓</a><a href="../../cad/Swerve-64-16-parts.zip" download>Parts + BOM ZIP · 16 MB ↓</a><a href="../../cad/parts/BOM.csv" download>BOM CSV ↓</a></div>
+<div class="dl-layout"><section id="left"><h3>Wheel &amp; fork</h3>
+<div class="dl-part" id="part-1" data-refs="I001"><button type="button">T61 wheel hub</button><span>×1</span><a download aria-label="T61 wheel hub STEP" href="../../cad/parts/print/I001-t61-wheel-hub.step">STEP</a><a download aria-label="T61 wheel hub STL" href="../../cad/parts/print/I001-t61-wheel-hub.stl">STL</a></div>
+<div class="dl-part" id="part-42" data-refs="I042"><button type="button">Drive sleeve</button><span>×1</span><a download aria-label="Drive sleeve STEP" href="../../cad/parts/print/I042-drive-sleeve.step">STEP</a><a download aria-label="Drive sleeve STL" href="../../cad/parts/print/I042-drive-sleeve.stl">STL</a></div>
+<div class="dl-part" id="part-4" data-refs="I004"><button type="button">Free sleeve</button><span>×1</span><a download aria-label="Free sleeve STEP" href="../../cad/parts/print/I004-free-sleeve.step">STEP</a><a download aria-label="Free sleeve STL" href="../../cad/parts/print/I004-free-sleeve.stl">STL</a></div>
+<div class="dl-part" id="part-11" data-refs="I011"><button type="button">Drive fork half</button><span>×1</span><a download aria-label="Drive fork half STEP" href="../../cad/parts/print/I011-drive-fork-half.step">STEP</a><a download aria-label="Drive fork half STL" href="../../cad/parts/print/I011-drive-fork-half.stl">STL</a></div>
+<div class="dl-part" id="part-10" data-refs="I010"><button type="button">Free fork half</button><span>×1</span><a download aria-label="Free fork half STEP" href="../../cad/parts/print/I010-free-fork-half.step">STEP</a><a download aria-label="Free fork half STL" href="../../cad/parts/print/I010-free-fork-half.stl">STL</a></div>
+<div class="dl-part" id="part-7" data-refs="I007"><button type="button">Drive bevel · 16T</button><span>×1</span><a download aria-label="Drive bevel · 16T STEP" href="../../cad/parts/print/I007-drive-bevel-16t.step">STEP</a><a download aria-label="Drive bevel · 16T STL" href="../../cad/parts/print/I007-drive-bevel-16t.stl">STL</a></div>
+<div class="dl-part" id="part-12" data-refs="I012"><button type="button">Idler bevel · 16T</button><span>×1</span><a download aria-label="Idler bevel · 16T STEP" href="../../cad/parts/print/I012-idler-bevel-16t.step">STEP</a><a download aria-label="Idler bevel · 16T STL" href="../../cad/parts/print/I012-idler-bevel-16t.stl">STL</a></div>
+<div class="dl-part" id="part-15" data-refs="I015"><button type="button">Square end plug</button><span>×1</span><a download aria-label="Square end plug STEP" href="../../cad/parts/print/I015-square-end-plug.step">STEP</a><a download aria-label="Square end plug STL" href="../../cad/parts/print/I015-square-end-plug.stl">STL</a></div>
+<div class="dl-part" id="part-16" data-refs="I016"><button type="button">Idler retaining cup</button><span>×1</span><a download aria-label="Idler retaining cup STEP" href="../../cad/parts/print/I016-idler-retaining-cup.step">STEP</a><a download aria-label="Idler retaining cup STL" href="../../cad/parts/print/I016-idler-retaining-cup.stl">STL</a></div></section>
+<div class="dl-viewer"><div class="dl-tools"><button id="toggle">Explode</button><button id="replay">Replay</button><button id="reset">Reset view</button></div><div class="dl-stage"><canvas aria-label="Interactive 64/16 module. Drag to rotate and tap a printed part to select it."></canvas></div><div id="status" role="status">Use the links to download individual parts.</div></div>
+<section id="right"><h3>Plates &amp; transmission</h3>
+<div class="dl-part" id="part-19" data-refs="I019"><button type="button">Upper plate</button><span>×1</span><a download aria-label="Upper plate STEP" href="../../cad/parts/print/I019-upper-plate.step">STEP</a><a download aria-label="Upper plate STL" href="../../cad/parts/print/I019-upper-plate.stl">STL</a></div>
+<div class="dl-part" id="part-18" data-refs="I018"><button type="button">Lower plate</button><span>×1</span><a download aria-label="Lower plate STEP" href="../../cad/parts/print/I018-lower-plate.step">STEP</a><a download aria-label="Lower plate STL" href="../../cad/parts/print/I018-lower-plate.stl">STL</a></div>
+<div class="dl-part" id="part-43" data-refs="I043"><button type="button">Fork cap</button><span>×1</span><a download aria-label="Fork cap STEP" href="../../cad/parts/print/I043-fork-cap.step">STEP</a><a download aria-label="Fork cap STL" href="../../cad/parts/print/I043-fork-cap.stl">STL</a></div>
+<div class="dl-part" id="part-45" data-refs="I045"><button type="button">Hall sensor slide</button><span>×1</span><a download aria-label="Hall sensor slide STEP" href="../../cad/parts/print/I045-hall-sensor-slide.step">STEP</a><a download aria-label="Hall sensor slide STL" href="../../cad/parts/print/I045-hall-sensor-slide.stl">STL</a></div>
+<div class="dl-part" id="part-8" data-refs="I008 / I009"><button type="button">Crown gear · 64T</button><span>×2</span><a download aria-label="Crown gear · 64T STEP" href="../../cad/parts/print/I008-crown-gear-64t.step">STEP</a><a download aria-label="Crown gear · 64T STL" href="../../cad/parts/print/I008-crown-gear-64t.stl">STL</a></div>
+<div class="dl-part" id="part-57" data-refs="I057 / I066"><button type="button">Guide ring</button><span>×2</span><a download aria-label="Guide ring STEP" href="../../cad/parts/print/I057-guide-ring.step">STEP</a><a download aria-label="Guide ring STL" href="../../cad/parts/print/I057-guide-ring.stl">STL</a></div>
+<div class="dl-part" id="part-20" data-refs="I020"><button type="button">Upper pinion · 21T</button><span>×1</span><a download aria-label="Upper pinion · 21T STEP" href="../../cad/parts/print/I020-upper-pinion-21t.step">STEP</a><a download aria-label="Upper pinion · 21T STL" href="../../cad/parts/print/I020-upper-pinion-21t.stl">STL</a></div>
+<div class="dl-part" id="part-31" data-refs="I031"><button type="button">Lower pinion · 21T</button><span>×1</span><a download aria-label="Lower pinion · 21T STEP" href="../../cad/parts/print/I031-lower-pinion-21t.step">STEP</a><a download aria-label="Lower pinion · 21T STL" href="../../cad/parts/print/I031-lower-pinion-21t.stl">STL</a></div>
+<div class="dl-part" id="part-36" data-refs="I036 / I039"><button type="button">Support washer</button><span>×2</span><a download aria-label="Support washer STEP" href="../../cad/parts/print/I036-support-washer.step">STEP</a><a download aria-label="Support washer STL" href="../../cad/parts/print/I036-support-washer.stl">STL</a></div>
+<div class="dl-part" id="part-38" data-refs="I038"><button type="button">Lower guide bushing</button><span>×1</span><a download aria-label="Lower guide bushing STEP" href="../../cad/parts/print/I038-lower-guide-bush.step">STEP</a><a download aria-label="Lower guide bushing STL" href="../../cad/parts/print/I038-lower-guide-bush.stl">STL</a></div></section></div>
+<div class="dl-notes"><p><b>Parts ZIP</b> · 38 module and 10 tooling STEP/STL pairs, plus a bill of materials for all 91 components. The exploded view isolates the 19 printable designs. The archive separates cut and cast parts from purchased hardware. DJI motors, shafts and MakerBeam T-nuts appear in the assembly only.</p>
+<p><b>Printing</b> · We use toughened PLA, including for the I038 guide bushing, with 5 walls. Use 50% infill for gears, pinions and hub, 20% for the other printed parts. Choose layer height and orientation for your printer.</p>
+<p><b>Original wheel files</b> · STL for the <a href="../../cad/wheel/T61-hub.stl" download>hub</a>, <a href="../../cad/wheel/Mould-base.stl" download>mould base</a>, <a href="../../cad/wheel/Mould-upper-ring.stl" download>upper ring</a> and <a href="../../cad/wheel/Locator-gauge.stl" download>locator gauge</a>. STEP for the <a href="../../cad/wheel/T61-hub.step" download>hub</a> and <a href="../../cad/wheel/Clamping-washer.step" download>clamping washer</a>.</p></div>
+<section class="dl-toolbox"><h3>Wheel mould &amp; drilling jig</h3><div class="dl-toolgrid"><div class="dl-part"><b>Base with integral locator</b><span>Make ×1</span><a href="../../cad/parts/tooling/Mould-base.step" aria-label="Base with integral locator STEP" download>STEP</a><a href="../../cad/parts/tooling/Mould-base.stl" aria-label="Base with integral locator STL" download>STL</a></div>
+<div class="dl-part"><b>Upper ring</b><span>Make ×1</span><a href="../../cad/parts/tooling/Mould-upper-ring.step" aria-label="Upper ring STEP" download>STEP</a><a href="../../cad/parts/tooling/Mould-upper-ring.stl" aria-label="Upper ring STL" download>STL</a></div>
+<div class="dl-part"><b>Clamping washer</b><span>Make or buy ×1</span><a href="../../cad/parts/tooling/Clamping-washer.step" aria-label="Clamping washer STEP" download>STEP</a><a href="../../cad/parts/tooling/Clamping-washer.stl" aria-label="Clamping washer STL" download>STL</a></div>
+<div class="dl-part"><b>ISO 4762 M3 × 25</b><span>Purchase ×5</span><a href="../../cad/parts/tooling/M3x25.step" aria-label="ISO 4762 M3 × 25 STEP" download>STEP</a><a href="../../cad/parts/tooling/M3x25.stl" aria-label="ISO 4762 M3 × 25 STL" download>STL</a></div>
+<div class="dl-part"><b>M3 knurled nut</b><span>Purchase ×5</span><a href="../../cad/parts/tooling/Knurled-nut.step" aria-label="M3 knurled nut STEP" download>STEP</a><a href="../../cad/parts/tooling/Knurled-nut.stl" aria-label="M3 knurled nut STL" download>STL</a></div>
+<div class="dl-part"><b>Measuring cup A</b><span>Workshop ×1</span><a href="../../cad/parts/tooling/Measuring-cup-A.step" aria-label="Measuring cup A STEP" download>STEP</a><a href="../../cad/parts/tooling/Measuring-cup-A.stl" aria-label="Measuring cup A STL" download>STL</a></div>
+<div class="dl-part"><b>Measuring cup B</b><span>Workshop ×1</span><a href="../../cad/parts/tooling/Measuring-cup-B.step" aria-label="Measuring cup B STEP" download>STEP</a><a href="../../cad/parts/tooling/Measuring-cup-B.stl" aria-label="Measuring cup B STL" download>STL</a></div>
+<div class="dl-part"><b>Mixing cup</b><span>Workshop ×1</span><a href="../../cad/parts/tooling/Mixing-cup.step" aria-label="Mixing cup STEP" download>STEP</a><a href="../../cad/parts/tooling/Mixing-cup.stl" aria-label="Mixing cup STL" download>STL</a></div>
+<div class="dl-part"><b>Locator gauge</b><span>Optional ×1</span><a href="../../cad/parts/tooling/Locator-gauge.step" aria-label="Locator gauge STEP" download>STEP</a><a href="../../cad/parts/tooling/Locator-gauge.stl" aria-label="Locator gauge STL" download>STL</a></div>
+<div class="dl-part"><b>Tube drilling jig</b><span>Make ×1</span><a href="../../cad/parts/tooling/Drilling-jig.step" aria-label="Tube drilling jig STEP" download>STEP</a><a href="../../cad/parts/tooling/Drilling-jig.stl" aria-label="Tube drilling jig STL" download>STL</a></div></div><p>The base includes its locator. The gauge is a separate fit check. Use the same T61 hub shown above. The jig guides a Ø3 mm drill 2.5 mm from the tube end.</p></section>
+</div>
 <p class="note">In the <a href="#module-3d">interactive 3D view</a>, turn the module to inspect it from any angle. The Transmission view hides the structure and fasteners to expose the gears. The wheel view isolates the hub and tread. The animated diagram shows how the drive and steering motions combine at reduced speed.</p>
 <h3 class="sp">Detailed references</h3><p>Each page below is a browser edition of the corresponding Markdown document, the source of record for that topic. Keep the downloaded folders together to use these pages offline.</p>
 <div class="shortcuts"><a href="reference/readme.html">Project overview ↗</a><a href="reference/cad.html">CAD files ↗</a><a href="reference/parts.html">Parts ↗</a><a href="reference/kinematics.html">Kinematics ↗</a><a href="reference/casting.html">Casting and safety ↗</a><a href="reference/assembly.html">Assembly ↗</a><a href="reference/rights.html">Credits and licences ↗</a></div>
@@ -5500,6 +5580,94 @@ document.addEventListener('keydown',e=>{
  const g={ArrowLeft:()=>tourner(-28,0),ArrowRight:()=>tourner(28,0),ArrowUp:()=>tourner(0,-28),ArrowDown:()=>tourner(0,28),r:()=>preset('oblique'),R:()=>preset('oblique'),'+':()=>grossir(1.25),'=':()=>grossir(1.25),'-':()=>grossir(.8),Home:()=>cadrer()};
  if(g[e.key]){e.preventDefault();g[e.key]()}
 });
+function setupPartsExplorer(model){
+const root=document.querySelector('#files .downloads');
+const T=Moteur3D,$=x=>root.querySelector(x),canvas=$('canvas'),statusEl=$('#status'),rows=new Map(),lookup=new Map(),meshes=[];
+let hover=null,selected=null,render=()=>{},t=0,goal=0,anim=0,yaw=.44,pitch=.41,zoom=1,drag=null;
+function highlight(id,lock=false){
+ if(lock)selected=selected===id?null:id;
+ hover=id;const key=hover||selected;
+ for(const [k,row] of rows){row.classList.toggle('on',key===k);row.firstChild.setAttribute('aria-pressed',String(selected===k))}
+ statusEl.textContent=key?rows.get(key).firstChild.textContent+'  ·  '+rows.get(key).dataset.refs:'Drag to rotate · Scroll to zoom · Tap a part';
+ render()
+}
+for(const row of root.querySelectorAll('.dl-layout .dl-part')){
+ const ids=row.dataset.refs.match(/\d+/g).map(Number),id=ids[0];
+ rows.set(id,row);
+ ids.forEach(x=>lookup.set(x,id));
+ row.onpointerenter=()=>highlight(id);row.onpointerleave=()=>highlight(null);row.addEventListener('focusin',()=>highlight(id));row.addEventListener('focusout',()=>highlight(null));row.onclick=e=>{if(!e.target.closest('a'))highlight(id,true)};
+
+}
+function init(){
+const scene=new T.Scene(),camera=new T.PerspectiveCamera(26,1,.005,3),renderer=new T.WebGLRenderer({canvas,antialias:true,alpha:true,powerPreference:'low-power'});
+renderer.setPixelRatio(Math.min(2,devicePixelRatio));const vec=(x=0,y=0,z=0)=>new T.Vector3(x,y,z);
+const light=new T.DirectionalLight(0xffffff,1.35);light.position.set(-2,4,3);scene.add(light,new T.HemisphereLight(0xffffff,0xc0d8e6,1.3));
+const pm=new T.PMREMGenerator(renderer);scene.environment=pm.fromScene(new T.RoomEnvironment(),.04).texture;scene.environmentIntensity=.44;
+const shifts={1:[0,0,0],4:[-37,0,0],42:[37,0,0],10:[-74,0,0],11:[74,0,0],7:[114,0,0],12:[-105,0,0],15:[-129,0,0],16:[-145,0,0],8:[0,33,0],9:[0,-33,0],57:[0,45,0],66:[0,-45,0],19:[0,88,0],18:[0,-96,0],43:[-61,44,0],45:[-116,38,8],20:[55,48,-15],31:[74,-36,10],36:[74,-60,10],39:[55,11,-15],38:[74,-46,10]};
+model.scene.updateMatrixWorld(true);
+model.scene.traverse(o=>{if(!o.isMesh)return;let n=model.parser.associations.get(o)?.nodes;
+for(let a=o.parent;!n&&a;a=a.parent)n=model.parser.associations.get(a)?.nodes;
+if(!n||n<5)return;
+const i=n-4,m=o.clone(false);o.matrixWorld.decompose(m.position,m.quaternion,m.scale);m.position.add(vec(.01545,-.0248125,0));m.visible=true;m.material=o.material.clone();m.material.side=2;
+if(i===45)m.material.color.setHex(0x99acba);if([7,12,20,31].includes(i))m.material.color.setHex(0xf39b28);
+if([10,11,18,19,57,66,42,4,15,16,36,39,38].includes(i))m.material.color.setHex(0x355971);
+if([8,9].includes(i))m.material.color.setHex(0x009d9b);
+m.geometry.computeBoundingSphere();meshes.push({m,i,key:lookup.get(i),home:m.position.clone(),offset:vec(...(shifts[i]||[0,0,0])).multiplyScalar(.001)});scene.add(m)});
+const centre=vec();
+render=()=>{const key=hover||selected;
+for(const {m,i,key:k,home,offset} of meshes){m.position.copy(home).addScaledVector(offset,t);m.visible=!!k||t<.97;
+const mat=m.material,fade=(!k?Math.min(1,t*1.6):0),opacity=(1-fade)*(key&&k!==key?.22:1);
+mat.transparent=opacity<1;mat.opacity=opacity;mat.depthWrite=opacity>=1;
+mat.emissive.setHex(key&&key===k?0xffa10a:0);mat.emissiveIntensity=.9;
+}
+const radius=(.325+t*.33)*Math.max(1,1.22/camera.aspect)/zoom;
+centre.set(.013*(1-t),.018*(1-t),0);camera.position.set(Math.sin(yaw)*Math.cos(pitch),Math.sin(pitch),Math.cos(yaw)*Math.cos(pitch)).multiplyScalar(radius).add(centre);camera.lookAt(centre);renderer.render(scene,camera);
+canvas.dataset.explosion=t.toFixed(3);canvas.dataset.active=key||'';
+};
+new ResizeObserver(()=>{let w=canvas.clientWidth,h=canvas.clientHeight;if(!w||!h)return;camera.aspect=w/h;camera.updateProjectionMatrix();renderer.setSize(w,h,false);render()}).observe(canvas);
+function animate(to,again=false){
+cancelAnimationFrame(anim);if(again){t=0;selected=null;highlight(null)}
+goal=to;const start=performance.now()+(again?400:0),from=t;
+$('#toggle').textContent=to?'Assemble':'Explode';
+function frame(now){const u=Math.max(0,Math.min(1,(now-start)/1250));t=from+(to-from)*u*u*(3-2*u);render();if(u<1)anim=requestAnimationFrame(frame)}
+anim=requestAnimationFrame(frame)}
+$('#toggle').onclick=()=>animate(1-goal);$('#replay').onclick=()=>animate(1,true);
+$('#reset').onclick=()=>{yaw=.44;pitch=.41;zoom=1;selected=null;highlight(null)};
+const origin=vec(),dir=vec(),A=vec(),B=vec(),C=vec(),P=vec(),Q=vec(),D=vec();
+function pick(e){
+const rect=canvas.getBoundingClientRect(),ndc=vec((e.clientX-rect.left)*2/rect.width-1,1-(e.clientY-rect.top)*2/rect.height,.5).unproject(camera);
+let hit=null,dist=Infinity;
+for(const {m,key} of meshes){
+if(!m.visible||(!key&&t>.2))continue;
+origin.copy(camera.position);m.worldToLocal(origin);dir.copy(ndc);m.worldToLocal(dir);dir.sub(origin).normalize();
+const {index,attributes,boundingSphere:s}=m.geometry;
+D.subVectors(s.center,origin);if(D.lengthSq()-D.dot(dir)**2>s.radius**2)continue;
+const pos=attributes.position,ix=index?.array;
+for(let j=0;j<(ix?ix.length:pos.count);j+=3){
+A.fromBufferAttribute(pos,ix?ix[j]:j);B.fromBufferAttribute(pos,ix?ix[j+1]:j+1).sub(A);C.fromBufferAttribute(pos,ix?ix[j+2]:j+2).sub(A);
+P.crossVectors(dir,C);const det=B.dot(P);if(Math.abs(det)<1e-15)continue;
+D.subVectors(origin,A);const u=D.dot(P)/det;if(u<0||u>1)continue;Q.crossVectors(D,B);const v=dir.dot(Q)/det;if(v<0||u+v>1)continue;
+const d=C.dot(Q)/det;if(d>0&&d<dist){dist=d;hit=key||null}
+}}
+return hit}
+canvas.onpointerdown=e=>{drag={x:e.clientX,y:e.clientY,a:yaw,b:pitch,m:false};canvas.setPointerCapture(e.pointerId)};
+canvas.onpointermove=e=>{if(drag){const x=e.clientX-drag.x,y=e.clientY-drag.y;if(Math.abs(x)+Math.abs(y)>4)drag.m=true;if(drag.m){yaw=drag.a-x*.008;pitch=Math.max(-1.5,Math.min(1.5,drag.b+y*.008));render()}}else if(e.pointerType==='mouse'){const n=pick(e);if(n!==hover)highlight(n)}};
+canvas.onpointerup=e=>{if(drag&&!drag.m){const id=pick(e);highlight(id,true);if(e.pointerType==='touch')highlight(null);if(id&&innerWidth<=1080){const r=rows.get(id).getBoundingClientRect();scrollBy(0,r.top-$('.dl-viewer').offsetHeight-80)}}drag=null};
+canvas.onpointercancel=()=>drag=null;canvas.onpointerleave=()=>highlight(null);
+canvas.onwheel=e=>{e.preventDefault();zoom=Math.max(.65,Math.min(4,zoom*Math.exp(-e.deltaY*.001)));render()};
+root.addEventListener('keydown',e=>{if(e.key==='Escape'){selected=null;highlight(null)}});
+canvas.dataset.meshes=meshes.length;canvas.dataset.prints=meshes.filter(x=>x.key).length;
+highlight(hover);if(!matchMedia('(prefers-reduced-motion: reduce)').matches)animate(1,true)
+}
+
+const observer=new IntersectionObserver(entries=>{
+ if(!entries.some(entry=>entry.isIntersecting))return;
+ observer.disconnect();
+ try{init()}catch(e){statusEl.textContent='3D unavailable. Use the download links below.';console.error(e)}
+},{threshold:.08});
+observer.observe(canvas);
+}
+
 async function demarrer(){
  try{
   const contexte=c.getContext('webgl2',{alpha:true,antialias:true,powerPreference:'high-performance',premultipliedAlpha:true});
@@ -5513,6 +5681,7 @@ async function demarrer(){
   pret=true;const photoDemandee=vue.hidden;if(photoDemandee)choisir(true);redimensionner();preset('oblique');afficher();if(photoDemandee)choisir(false);
   moteur.shadowMap.autoUpdate=false;
   $('chargement').hidden=true;vue.classList.add('pret');mechanism.attach(gltf);
+  setupPartsExplorer(gltf);
   new ResizeObserver(()=>{if(pret&&!vue.hidden&&(surface.clientWidth!==largeur||surface.clientHeight!==hauteur))redimensionner()}).observe(surface)
  }catch(e){secours(e)}
 }

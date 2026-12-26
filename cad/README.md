@@ -2,7 +2,7 @@
 
 [Project overview](../README.md) · [Parts list](../docs/parts.md) · [Wheel and mould guide](../docs/casting.md)
 
-This design reference includes one complete 64/16 module in STEP. Only the wheel hub and its tooling have separate fabrication files. For crown gears, fork halves, plates, pinions, sleeves and guide rings, use the [module assembly](#module).
+This design reference includes one complete 64/16 module in STEP. Download the [individual STEP and STL files](Swerve-64-16-parts.zip) with the [bill of materials](parts/BOM.csv). The archive includes 19 printable designs for 22 pieces, plus fabrication, hardware reference and tooling files.
 
 Use **millimetres** for every file. STEP carries units. Select millimetres explicitly when importing STL.
 

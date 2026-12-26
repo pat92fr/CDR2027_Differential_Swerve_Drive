@@ -1,0 +1,56 @@
+﻿Scope,Group,CAD quantity,Additional quantity,Item,Supply,STEP occurrences,Notes (mm),STEP file,STL file
+Module,Wheel and axle,1,,Red PLA hub,Print · PLA,I001,T61 wheel design with twelve anchors. The hub stays in the wheel.,print/I001-t61-wheel-hub.step,print/I001-t61-wheel-hub.stl
+Module,Wheel and axle,1,,White polyurethane tread,Cast,I091,"VytaFlex 50, cast directly around I001.",fabricate/I091-white-polyurethane-tread.step,fabricate/I091-white-polyurethane-tread.stl
+Module,Wheel and axle,1,,Aluminium square tube,Cut and drill,I002,"6 × 6 × 1 wall section, about 57.40 long. Check pin position before cutting.",fabricate/I002-aluminium-square-tube.step,fabricate/I002-aluminium-square-tube.stl
+Module,Wheel and axle,1,,Drive sleeve,Print · PLA,I042,"PLA, 12.46 square and Ø9.345 pilot.",print/I042-drive-sleeve.step,print/I042-drive-sleeve.stl
+Module,Wheel and axle,1,,Free-side sleeve,Print · PLA,I004,"PLA, 4.38 shoulder.",print/I004-free-sleeve.step,print/I004-free-sleeve.stl
+Module,Wheel and axle,1,,Ø3 × 10 pin,Purchase,I006,Locks the drive bevel pinion to the tube.,reference/I006-3-x-10-pin.step,reference/I006-3-x-10-pin.stl
+Module,Wheel and axle,1,,16-tooth drive bevel pinion,Print · PLA,I007,"Module 1, pinned to the axle.",print/I007-drive-bevel-16t.step,print/I007-drive-bevel-16t.stl
+Module,Wheel and axle,1,,16-tooth idler bevel pinion,Print · PLA,I012,"Module 1, bell-shaped body on two bearings.",print/I012-idler-bevel-16t.step,print/I012-idler-bevel-16t.stl
+Module,Wheel and axle,1,,Square end plug,Print · PLA,I015,"3.94 square shank, Ø6 journal, M2.5 thread.",print/I015-square-end-plug.step,print/I015-square-end-plug.stl
+Module,Wheel and axle,1,,Idler retaining cup,Print · PLA,I016,"Ø9.7 × 3.3, stepped for the MR106 inner race.",print/I016-idler-retaining-cup.step,print/I016-idler-retaining-cup.stl
+Module,Gears and motors,2,,DJI M2006 P36 gearmotor,Purchase,I021 I026,One drives each crown gear. Confirm the supplied shaft and pin arrangement. Supplier geometry in the complete assembly only.,,
+Module,Gears and motors,2,,Ø6 gearbox output shaft,Check motor kit,I022 I027,Two shafts shown separately. Count once with the gearmotors if supplied. Supplier geometry in the complete assembly only.,,
+Module,Gears and motors,2,,Ø3 × 13.2 pin,Purchase,I032 I033,One per gearbox output. Check kit contents first.,reference/I032-3-x-13-2-pin.step,reference/I032-3-x-13-2-pin.stl
+Module,Gears and motors,1,,Upper 21-tooth pinion,Print · PLA,I020,"PLA with integral guide journal, 8 mm tooth face.",print/I020-upper-pinion-21t.step,print/I020-upper-pinion-21t.stl
+Module,Gears and motors,1,,Lower 21-tooth pinion,Print · PLA,I031,"PLA with separate guide I038, 8 mm tooth face.",print/I031-lower-pinion-21t.step,print/I031-lower-pinion-21t.stl
+Module,Gears and motors,1,,Lower motor guide bushing,Print · PLA,I038,"PLA, 15 mm journal and 0.6 mm shoulder.",print/I038-lower-guide-bush.step,print/I038-lower-guide-bush.stl
+Module,Gears and motors,2,,Stepped motor support washer,Print · PLA,I036 I039,"Ø18.6, recessed for the M2.5 screw head.",print/I036-support-washer.step,print/I036-support-washer.stl
+Module,Gears and motors,2,,64-tooth compound crown gear,Print · PLA,I008 I009,"PLA, helical outer teeth and bevel face on one part.",print/I008-crown-gear-64t.step,print/I008-crown-gear-64t.stl
+Module,Gears and motors,2,,Guide ring,Print · PLA,I057 I066,"PLA, Ø49 bore × Ø61 outside × 6 thick. One per crown gear.",print/I057-guide-ring.step,print/I057-guide-ring.stl
+Module,Bearings,4,,6702-ZZ,Purchase,I003 I005 I034 I035,"15 × 21 × 4. Two on the axle, two under the motor pinions.",reference/I003-6702-zz.step,reference/I003-6702-zz.stl
+Module,Bearings,1,,6700-ZZ,Purchase,I013,"10 × 15 × 4, idler.",reference/I013-6700-zz.step,reference/I013-6700-zz.stl
+Module,Bearings,1,,MR106-ZZ,Purchase,I014,"6 × 10 × 3, idler.",reference/I014-mr106-zz.step,reference/I014-mr106-zz.stl
+Module,Bearings,1,,6707-ZZ,Purchase,I041,"35 × 44 × 5, upper fork pivot.",reference/I041-6707-zz.step,reference/I041-6707-zz.stl
+Module,Structure and index,1,,Free-side fork half,Print · PLA,I010,Free side (-X).,print/I010-free-fork-half.step,print/I010-free-fork-half.stl
+Module,Structure and index,1,,Drive-side fork half,Print · PLA,I011,Drive side (+X).,print/I011-drive-fork-half.step,print/I011-drive-fork-half.stl
+Module,Structure and index,1,,Lower plate,Print · PLA,I018,Includes the 3 mm floor and lower guide opening.,print/I018-lower-plate.step,print/I018-lower-plate.stl
+Module,Structure and index,1,,Upper plate,Print · PLA,I019,Carries the motors and pivot.,print/I019-upper-plate.step,print/I019-upper-plate.stl
+Module,Structure and index,4,,M3 female–female standoff,Purchase,I079 I080 I081 I082,Aluminium Ø5 × 20. Check thread depth at both ends.,reference/I079-m3-female-female-standoff.step,reference/I079-m3-female-female-standoff.stl
+Module,Structure and index,1,,Fork cap,Print · PLA,I043,"Ø38 × 2.425, with magnet pocket.",print/I043-fork-cap.step,print/I043-fork-cap.stl
+Module,Structure and index,1,,Neodymium disc magnet,Purchase,I044,"Ø6 × 2, steering index.",reference/I044-neodymium-disc-magnet.step,reference/I044-neodymium-disc-magnet.stl
+Module,Structure and index,1,,Hall sensor slide,Print · PLA,I045,White PLA.,print/I045-hall-sensor-slide.step,print/I045-hall-sensor-slide.stl
+Module,Structure and index,1,,OH49E Hall sensor,Purchase,I046,Sensitive face towards the fork cap.,reference/I046-oh49e-hall-sensor.step,reference/I046-oh49e-hall-sensor.stl
+Module,Structure and index,4,,MakerBeam M3 T-nut,Purchase,I084 I086 I088 I090,"Reference 106096, CAD model 101619. Check the mating slot. Supplier geometry in the complete assembly only.",,
+Module,Screws,16,,ISO 4762 socket head M2 × 6,Purchase,I058 I059 I060 I061 I062 I063 I064 I065 I067 I068 I069 I070 I071 I072 I073 I074,Eight per guide ring.,reference/I058-iso-4762-socket-head-m2-x-6.step,reference/I058-iso-4762-socket-head-m2-x-6.stl
+Module,Screws,3,,ISO 4762 socket head M2.5 × 12,Purchase,I017 I037 I040,One idler retainer and two motor supports.,reference/I017-iso-4762-socket-head-m2-5-x-12.step,reference/I017-iso-4762-socket-head-m2-5-x-12.stl
+Module,Screws,4,,ISO 4762 socket head M3 × 18,Purchase,I049 I050 I051 I052,Standoffs from above.,reference/I049-iso-4762-socket-head-m3-x-18.step,reference/I049-iso-4762-socket-head-m3-x-18.stl
+Module,Screws,4,,ISO 4762 socket head M3 × 20,Purchase,I083 I085 I087 I089,Mounting screws into the T-nuts.,reference/I083-iso-4762-socket-head-m3-x-20.step,reference/I083-iso-4762-socket-head-m3-x-20.stl
+Module,Screws,2,,ISO 10642 countersunk M2.5 × 10,Purchase,I047 I048,Hall sensor slide.,reference/I047-iso-10642-countersunk-m2-5-x-10.step,reference/I047-iso-10642-countersunk-m2-5-x-10.stl
+Module,Screws,6,,ISO 10642 countersunk M3 × 6,Purchase,I023 I024 I025 I028 I029 I030,Three per motor.,reference/I023-iso-10642-countersunk-m3-x-6.step,reference/I023-iso-10642-countersunk-m3-x-6.stl
+Module,Screws,4,,ISO 10642 countersunk M3 × 12,Purchase,I053 I054 I055 I056,Fork cap.,reference/I053-iso-10642-countersunk-m3-x-12.step,reference/I053-iso-10642-countersunk-m3-x-12.stl
+Module,Screws,4,,ISO 10642 countersunk M3 × 20,Purchase,I075 I076 I077 I078,Standoffs from below.,reference/I075-iso-10642-countersunk-m3-x-20.step,reference/I075-iso-10642-countersunk-m3-x-20.stl
+Electronics,Electronics,0,2,DJI RoboMaster C610 motor controller,Purchase,,One per M2006 P36 gearmotor.,,
+Electronics,Electronics,0,1,CAN-capable control board,Purchase,,For the two controllers. A board can be shared across modules.,,
+Mould,Wheel tooling,0,1,Base with integral locator,Make,,Five Ø2.7 bores. Locator is part of the base.,tooling/Mould-base.step,tooling/Mould-base.stl
+Mould,Wheel tooling,0,1,Upper ring,Make,,Four Ø3.3 corner holes.,tooling/Mould-upper-ring.step,tooling/Mould-upper-ring.stl
+Mould,Wheel tooling,0,1,Clamping washer,Make or buy,,Ø20 × 3 with Ø3.4 bore under the centre nut.,tooling/Clamping-washer.step,tooling/Clamping-washer.stl
+Mould,Wheel tooling,0,5,ISO 4762 M3 × 25,Purchase,,Four corner screws and one centre screw.,tooling/M3x25.step,tooling/M3x25.stl
+Mould,Wheel tooling,0,5,M3 knurled nut,Purchase,,Ø8 × 4 in CAD.,tooling/Knurled-nut.step,tooling/Knurled-nut.stl
+Mould,Wheel tooling,0,1,Measuring cup A,Workshop,,Nominal 12.405 mL mark. Use verified measuring equipment.,tooling/Measuring-cup-A.step,tooling/Measuring-cup-A.stl
+Mould,Wheel tooling,0,1,Measuring cup B,Workshop,,Nominal 12.405 mL mark. Use verified measuring equipment.,tooling/Measuring-cup-B.step,tooling/Measuring-cup-B.stl
+Mould,Wheel tooling,0,1,Mixing cup,Workshop,,Ø50 with pouring lip.,tooling/Mixing-cup.step,tooling/Mixing-cup.stl
+Tooling,Wheel tooling,0,1,Locator gauge,Optional,,"Separate fit check, not part of the mould.",tooling/Locator-gauge.step,tooling/Locator-gauge.stl
+Tooling,Axle tooling,0,1,Tube drilling jig,Make,,Ø3 guide 2.5 from the stop. 6.2 channel for 6 × 6 tube. Print with outer roof face down.,tooling/Drilling-jig.step,tooling/Drilling-jig.stl
+Mould,Shared,0,0,Shared wheel hub,Already counted,I001,Use the same part as in the module. Do not count twice.,print/I001-t61-wheel-hub.step,print/I001-t61-wheel-hub.stl
+Mould,Shared,0,0,Finished tread,Already counted,I091,Use the same part as in the module. Do not count twice.,fabricate/I091-white-polyurethane-tread.step,fabricate/I091-white-polyurethane-tread.stl

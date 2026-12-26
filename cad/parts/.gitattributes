@@ -1,0 +1,4 @@
+# Keep generated CAD exports byte-identical to the files in the download archive.
+*.step binary
+*.stl binary
+BOM.csv text eol=lf

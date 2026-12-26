@@ -26,7 +26,7 @@ In the STEP, X follows the axle and Z follows the steering pivot. The pinned dri
 ## 3. Prepare the crown gears and motor drives
 
 - Attach one guide ring to the flat back of each crown gear with eight M2 × 6 socket screws. The holes are spaced by 45° on a Ø55 circle. Keep the heads below the sliding surface. Turn both bevel faces towards the wheel.
-- Fit both gearmotors to the upper plate with three countersunk M3 × 6 screws each. Match shaft flats and transverse pin holes before inserting the Ø3 × 13.2 pins. The upper-stage pinion `I020` has an integral guide. The lower-stage pinion `I031` takes the separate aluminium bushing `I038` with its 0.6 shoulder.
+- Fit both gearmotors to the upper plate with three countersunk M3 × 6 screws each. Match shaft flats and transverse pin holes before inserting the Ø3 × 13.2 pins. The upper-stage pinion `I020` has an integral guide. The lower-stage pinion `I031` takes the separate printed PLA bushing `I038` with its 0.6 shoulder.
 - Seat the two motor-guide 6702-ZZ bearings and the Ø18.6 stepped motor support washers. Use one M2.5 × 12 socket screw per support. Verify that each outer race is supported and each rotating washer clears the Ø19 opening in the lower plate.
 
 ## 4. Close the plates and align the pivot
