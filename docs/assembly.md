@@ -16,11 +16,11 @@ In the STEP, X follows the axle and Z follows the steering pivot. The pinned dri
 
 ## 2. Build the wheel and fork
 
-**Fit the wheel bearings and bring the fork halves together before fitting either bevel pinion.** Each 6702-ZZ has a Ø15 bore and Ø21 outside diameter. The Ø21 seat opens towards the wheel and narrows to Ø19 on the outside of each fork half. The bearing must enter from the wheel side. The [illustrated sheet](interactive/assembly-sheet.png) shows the parts in groups for clarity.
+**Pin the drive bevel pinion to the tube first. Fit the idler only after closing the fork.** Each 6702-ZZ has a Ø15 bore and Ø21 outside diameter. The Ø21 seat opens towards the wheel and narrows to Ø19 on the outside of each fork half. The bearing must enter from the wheel side. The [illustrated sheet](interactive/assembly-sheet.png) shows the parts in groups for clarity.
 
-1. Put the finished wheel between the sleeves with the **square socket towards +X**. Slide in the tube. Seat the two wheel 6702-ZZ bearings `I003` and `I005` on their journals, centred 14 mm either side of the wheel centre in CAD.
-2. Bring the free and drive fork halves `I010` and `I011` around the bearings. Check that the wheel stays centred and can turn without either sleeve rubbing a bearing shield.
-3. Align the drive bevel pinion `I007` with the tube hole. Fit the Ø3 × 10 pin `I006`. Check that it clears the surrounding gear teeth.
+1. Align the drive bevel pinion `I007` with the tube hole. Fit the Ø3 × 10 pin `I006`. Check that it clears the surrounding gear teeth.
+2. Fit the 6702-ZZ bearings `I003` and `I005` into the drive and free fork halves from the wheel side. Pass the free end of the tube through the drive half `I011` so the pinned bevel pinion stays outside on +X.
+3. Fit the sleeves to the wheel with the **square socket towards +X**. Slide the wheel and sleeves onto the tube. Bring the free half `I010` into place. The bearing centres are 14 mm either side of the wheel centre in CAD. Check that the wheel stays centred and can turn without either sleeve rubbing a bearing shield.
 4. On the free side, dry-fit the square plug `I015` in the tube. Its 3.94 square shank has 10 mm of insertion for bonding. Check the 6700-ZZ and MR106-ZZ seats in the bell-shaped idler `I012`. The Ø6 plug journal locates the MR106. Fit cup `I016` and the M2.5 × 12 socket screw. The cup boss must bear on the inner race. The idler must spin independently of the axle.
 
 ## 3. Prepare the crown gears and motor drives
