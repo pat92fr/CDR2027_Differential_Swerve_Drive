@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' file: data:; connect-src 'none'; frame-src 'self' file:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' file: data:; media-src 'self' file:; connect-src 'none'; frame-src 'self' file:; base-uri 'none'; form-action 'none'">
 <meta name="author" content="Module design by Pat92fr and Mike 118"><meta name="author" content="Wheel design by Pat92fr"><meta name="referrer" content="no-referrer"><title>64/16 Swerve Module · Mars Attacks!</title>
 <meta name="description" content="Explore the differential, try three frame layouts and follow the assembly and casting guides.">
 <meta property="og:type" content="website">
@@ -522,6 +522,16 @@ canvas{inset:0;max-width:none}
 @media print{.dl-viewer{display:none}.dl-layout{grid-template-columns:1fr 1fr}}
 }
 </style>
+<style>
+#film{width:min(100%,264px);margin:0 auto;text-align:center;scroll-margin-top:10px}
+#film video{display:block;width:100%;height:auto;aspect-ratio:9/16;border-radius:14px;background:#040f19;box-shadow:0 6px 18px #102f4226}
+#film figcaption{font-size:14px;font-weight:600;margin-top:10px}
+#film video:focus-visible{outline:3px solid #007875;outline-offset:3px}
+@media(min-width:960px){.reference-top .purpose{grid-template-columns:22% 1fr 36%;gap:3%;align-items:center}}
+@media(min-width:761px) and (max-width:959px){.reference-top .purpose{grid-template-columns:32% 1fr;gap:26px;align-items:center}.purpose #figures{grid-column:1/-1}}
+@media(max-width:760px){.reference-top .purpose{grid-template-columns:100%;gap:24px}}
+@media print{#film,.film-link{display:none}.reference-top .purpose{grid-template-columns:1fr 1fr}}
+</style>
 </head>
 <body id="home">
 <header><div class="wrap"><a class="brand" href="#home"><span class="brandmark" aria-hidden="true"></span>Mars Attacks!</a>
@@ -534,7 +544,7 @@ canvas{inset:0;max-width:none}
 <p class="intro">Two fixed motors drive and steer one wheel through a differential. Study the design and adapt it to your robot. The assembly STEP is the starting point for making your own parts.</p>
 <div class="cover-jumps"><a class="voir-mobile" href="#module-3d">Module in 3D ↓</a><a class="jump-examples" href="#integration-examples">Integration examples ↓</a></div>
 <p class="tested"><strong>Field tested. Endurance test ongoing.</strong><br>Built and driven under power on a robot.</p><div class="credit"><b>Module design by Pat92fr and Mike 118</b><b>Wheel design by Pat92fr</b><span>The Mars Attacks! team competes in the French Robotics Cup (Coupe de France de Robotique).</span></div>
-<p class="rm-info">RM Next is the CAD software used for the models and renders.</p><div class="actions"><a class="btn" href="rm-next/gallery.html#module">RM Next renders <span>↗</span></a><button class="btn secondary" data-planche>Assembly sheet <span>↗</span></button></div></div>
+<p class="rm-info">RM Next is the CAD software used for the models and renders.</p><div class="actions"><a class="btn secondary film-link" href="#film">▶ Watch 10 s</a><a class="btn" href="rm-next/gallery.html#module">RM Next renders <span>↗</span></a><button class="btn secondary" data-planche>Assembly sheet <span>↗</span></button></div></div>
 <section class="lecteur" id="module-3d" aria-label="Explore the 64/16 Swerve Module">
 <div class="v-onglets" role="group" aria-label="Choose a viewing mode">
 <button id="v-interactif" aria-pressed="true" aria-controls="v-scene"><svg viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 5v10"/></svg> Interactive 3D view</button>
@@ -562,6 +572,35 @@ canvas{inset:0;max-width:none}
 </div>
 <section class="reference-top" id="overview" aria-labelledby="why"><div class="wrap">
 <div class="purpose">
+<figure id="film">
+<video width="540" height="960" controls playsinline preload="none" poster="media/poster.jpg" src="media/differential-swerve.mp4" aria-label="Differential Swerve, 10 seconds with instrumental music" aria-describedby="film-summary"></video>
+<figcaption><a href="https://youtube.com/shorts/lIf1Bk99o6s?feature=share" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a><br><a href="media/differential-swerve.mp4">Open MP4 · 8.5 MB ↗</a></figcaption>
+<span id="film-summary" hidden>The module separates into 22 printed pieces. Opposite motor speeds roll the wheel and equal speeds steer it. The module reassembles and appears on two, three and four-module chassis.</span>
+</figure>
+<script>
+(()=>{
+ const movie=document.querySelector('#film video');
+ const desktop=matchMedia('(min-width: 960px) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)');
+ if(!desktop.matches || navigator.connection?.saveData || !('IntersectionObserver' in window))return;
+ let visible=false, automatic=true;
+ movie.muted=true;
+ movie.loop=true;
+ function update(){
+   if(!visible || document.hidden || !desktop.matches){
+     movie.pause();
+     if(!desktop.matches){automatic=false;movie.loop=false}
+   }else if(automatic)movie.play().catch(()=>{automatic=false});
+ }
+ movie.addEventListener('pause',()=>{if(visible && !document.hidden)automatic=false});
+ movie.addEventListener('volumechange',()=>{if(!movie.muted)automatic=false});
+ new IntersectionObserver(([entry])=>{
+   visible=entry.intersectionRatio>=.35;
+   update();
+ },{threshold:.35}).observe(movie);
+ document.addEventListener('visibilitychange',update);
+ desktop.addEventListener('change',update);
+})();
+</script>
 <div><div class="kicker">The design</div><h2 id="why">Why a differential swerve?</h2>
 <p><strong>What is a differential swerve module?</strong> A swerve module is a wheel that can both roll and point in any direction. In a <em>differential</em> swerve, two fixed motors share both jobs through a differential. Turn the two outputs at equal speeds in opposite directions and the wheel rolls. Turn them the same way and the wheel steers. Any other combination does both at once.</p>
 <details><summary>How it compares with other drives</summary><div>

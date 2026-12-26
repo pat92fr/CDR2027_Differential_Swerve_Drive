@@ -1,18 +1,18 @@
 # 64/16 differential swerve module
 
-**[Open the interactive guide](https://pat92fr.github.io/CDR2027_Differential_Swerve_Drive/)** · [Try the 3D simulator](https://pat92fr.github.io/CDR2027_Differential_Swerve_Drive/docs/interactive/index.html#motion)
+**Two fixed motors drive and steer one wheel.** Explore the mechanism built by **Mars Attacks!** for the French Robotics Cup (*Coupe de France de Robotique*).
 
-Two fixed motors drive and steer one wheel. This **design reference** shows how the differential, fork and cast polyurethane tread work together so that other teams can study the design and adapt it.
+[![Watch the 10-second film showing the assembled module, its 22 printed pieces, the differential in motion and three robot layouts](docs/interactive/media/preview.jpg)](https://pat92fr.github.io/CDR2027_Differential_Swerve_Drive/docs/interactive/index.html#film)
 
-**Mars Attacks!** takes part in the French Robotics Cup (*Coupe de France de Robotique*).
+**[Watch on YouTube](https://youtube.com/shorts/lIf1Bk99o6s?feature=share)** · [Video with sound · MP4](https://pat92fr.github.io/CDR2027_Differential_Swerve_Drive/docs/interactive/media/differential-swerve.mp4)
+
+**[Open the interactive guide](https://pat92fr.github.io/CDR2027_Differential_Swerve_Drive/)** · [Explore in 3D](https://pat92fr.github.io/CDR2027_Differential_Swerve_Drive/docs/interactive/index.html#module-3d) · [Try the simulator](https://pat92fr.github.io/CDR2027_Differential_Swerve_Drive/docs/interactive/index.html#motion) · [38 workshop photos](https://pat92fr.github.io/CDR2027_Differential_Swerve_Drive/docs/interactive/index.html#photos)
+
+**Build files** · [Browse individual parts](https://pat92fr.github.io/CDR2027_Differential_Swerve_Drive/docs/interactive/index.html#files) · [Assembly STEP](https://pat92fr.github.io/CDR2027_Differential_Swerve_Drive/cad/Module-Swerve-64-16.step) · [Parts + BOM ZIP](https://pat92fr.github.io/CDR2027_Differential_Swerve_Drive/cad/Swerve-64-16-parts.zip) · [Bill of materials CSV](https://pat92fr.github.io/CDR2027_Differential_Swerve_Drive/cad/parts/BOM.csv)
 
 **Module design** by Pat92fr and Mike 118 · **Wheel design** by Pat92fr
 
-[How it works](#how-it-works) · [Integration examples](#integration-examples) · [Key figures](#key-figures) · [Workshop photos](#workshop-photos) · [Module STEP](cad/Module-Swerve-64-16.step) · [Open offline](#start-here)
-
-[![Mars Attacks! 64/16 differential swerve module with two fixed motors above the red crown gears, shown in a CAD render](docs/interactive/rm-next/render-module-overview.jpg)](https://pat92fr.github.io/CDR2027_Differential_Swerve_Drive/docs/interactive/index.html#module-3d)
-
-**Field tested. Endurance test ongoing.**
+[How it works](#how-it-works) · [Integration examples](#integration-examples) · [Key figures](#key-figures) · [Workshop photos](#workshop-photos) · [Open offline](#start-here)
 
 ## Project status
 
@@ -92,7 +92,7 @@ At maximum travel speed there is no speed margin left for steering. The traction
 | --- | --- |
 | Explore the mechanism | [Module in 3D](https://pat92fr.github.io/CDR2027_Differential_Swerve_Drive/docs/interactive/index.html#module-3d) · [Mould in 3D](https://pat92fr.github.io/CDR2027_Differential_Swerve_Drive/docs/interactive/index.html#mould-3d) · [CAD renders](https://pat92fr.github.io/CDR2027_Differential_Swerve_Drive/docs/interactive/rm-next/gallery.html#module) |
 | Inspect or extract a component | [CAD files, units and orientations](cad/README.md) |
-| Identify parts for one module and its mould | [Bill of materials](docs/parts.md) · [CSV](docs/parts.csv) · [Illustrated glossary](docs/parts.md#illustrated-glossary) |
+| Identify parts for one module and its mould | [Complete BOM CSV](cad/parts/BOM.csv) · [Parts guide](docs/parts.md) · [Parts summary CSV](docs/parts.csv) · [Illustrated glossary](docs/parts.md#illustrated-glossary) |
 | See how we cast the white tread | [Material safety, mould and inspection](docs/casting.md) |
 | See how the fork, bearings and gears fit | [Assembly and bench checks](docs/assembly.md) |
 
@@ -102,7 +102,7 @@ A [CAN-capable control board and two C610 controllers](docs/parts.md#electronics
 
 ### What we use
 
-The [assembly STEP](cad/Module-Swerve-64-16.step) contains **91 occurrences** in one static pose. Download the [individual STEP and STL files](cad/Swerve-64-16-parts.zip) with the [bill of materials](cad/parts/BOM.csv). The archive includes 19 printable designs for 22 pieces, plus fabrication, hardware reference and tooling files.
+The [assembly STEP](cad/Module-Swerve-64-16.step) contains **91 occurrences** in one static pose. Download the [individual STEP and STL files](cad/Swerve-64-16-parts.zip) with the [bill of materials](cad/parts/BOM.csv). The archive includes 19 printable designs for 22 pieces, plus fabrication files, hardware references, the tube drilling jig and wheel mould tooling. The CSV lists quantities and sourcing for one module, with tooling listed separately.
 
 We recommend toughened PLA, sold as **PLA+, PLA Pro or Tough PLA**. We use **5 walls (perimeters)** and **50% infill** for the crown gears, pinions and hub, with **20% infill** for the other printed module parts. Choose layer height and orientation for your printer.
 
@@ -110,7 +110,7 @@ A single pour of VytaFlex 50 forms the running surface and fills twelve anchors 
 
 ## Workshop photos
 
-Select any photograph for the full-size image or [browse the interactive photo gallery](https://pat92fr.github.io/CDR2027_Differential_Swerve_Drive/docs/interactive/index.html#photos). CAD colours help identify parts. The workshop photographs show a red fork and red mould where the CAD model uses black and turquoise respectively.
+Follow the build from the cast wheel to the assembled differential in [38 workshop photos](https://pat92fr.github.io/CDR2027_Differential_Swerve_Drive/docs/interactive/index.html#photos). Select a preview below for the full-size image. CAD colours help identify parts. The workshop photographs show a red fork and red mould where the CAD model uses black and turquoise respectively.
 
 | First view | Second view |
 | --- | --- |
@@ -119,7 +119,9 @@ Select any photograph for the full-size image or [browse the interactive photo g
 | [![Close-up of the square drive socket and the twelve white tread keys around the red hub.](docs/interactive/field-photos/wheel-socket-thumb.jpg)](docs/interactive/field-photos/wheel-socket.jpg) | [![Wheel lying flat between the two red mould parts, with the circular bore facing up.](docs/interactive/field-photos/wheel-bore-thumb.jpg)](docs/interactive/field-photos/wheel-bore.jpg) |
 | The white tread keys into twelve rounded pockets around the red hub. The square drive socket is visible at the centre. | The hub has a round bore on the face opposite the square drive socket. |
 | [![A silver bearing separates the hub from the red drive bevel pinion. The hollow square end of the aluminium tube faces the camera.](docs/interactive/field-photos/wheel-pinion-thumb.jpg)](docs/interactive/field-photos/wheel-pinion.jpg) | [![Edge-on view of the white tread, with a silver bearing and a red bevel pinion on each side.](docs/interactive/field-photos/wheel-profile-thumb.jpg)](docs/interactive/field-photos/wheel-profile.jpg) |
-| A bearing sits between the wheel and the red bevel pinion. The open end of the 6 × 6 mm aluminium tube is visible at the tip of the pinion. | Seen edge-on, the wheel has a bearing and a bevel pinion on each side. A fine line runs around the middle of the tread. |
+| A bearing sits between the wheel and the red bevel pinion. The open end of the 6 × 6 mm aluminium tube is visible at the tip of the pinion. | This dry fit shows both pinions. Fitting both now would prevent installation of the fork. |
+| [![Two wheels in open forks](docs/interactive/field-photos/wheel-in-fork-thumb.jpg)](docs/interactive/field-photos/wheel-in-fork.jpg) | [![Retaining screws on the idler pinions](docs/interactive/field-photos/idler-retainer-thumb.jpg)](docs/interactive/field-photos/idler-retainer.jpg) |
+| The wheel sits in the first half of the fork with the square tube through the hub. | A screw and washer retain the idler pinion while allowing it to turn freely. |
 | [![Tilted red fork with the tread projecting through the guide ring and a bevel pinion beside the crown gear.](docs/interactive/field-photos/carrier-pinion-thumb.jpg)](docs/interactive/field-photos/carrier-pinion.jpg) | [![Silver pivot bearing on the red fork, with a bevel pinion on the left and a crown gear below.](docs/interactive/field-photos/carrier-bearing-thumb.jpg)](docs/interactive/field-photos/carrier-bearing.jpg) |
 | The bevel pinion meshes with the red crown gear. The black guide ring sits on the opposite face of the crown gear. | The upper pivot bearing fits around the top of the fork. The tread is visible through the side opening. |
 | [![Side view of the two red crown gears, with the open end of the square aluminium tube visible in the gap.](docs/interactive/field-photos/gear-stack-thumb.jpg)](docs/interactive/field-photos/gear-stack.jpg) | [![Underside of the lower plate with the tread inside the red guide ring, two circular openings to the left and a crown gear below.](docs/interactive/field-photos/wheel-opening-thumb.jpg)](docs/interactive/field-photos/wheel-opening.jpg) |
