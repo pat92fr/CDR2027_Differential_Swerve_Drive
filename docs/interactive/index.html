@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' file: data:; media-src 'self' file:; connect-src 'none'; frame-src 'self' file:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' file: data:; media-src 'self' file:; connect-src 'none'; frame-src 'self' file: https://www.youtube-nocookie.com/embed/yguMRWowImQ; base-uri 'none'; form-action 'none'">
 <meta name="author" content="Module design by Pat92fr and Mike 118"><meta name="author" content="Wheel design by Pat92fr"><meta name="referrer" content="no-referrer"><title>64/16 Swerve Module · Mars Attacks!</title>
 <meta name="description" content="Explore the differential, try three frame layouts and follow the assembly and casting guides.">
 <meta property="og:type" content="website">
@@ -531,6 +531,42 @@ canvas{inset:0;max-width:none}
 @media(min-width:761px) and (max-width:959px){.reference-top .purpose{grid-template-columns:32% 1fr;gap:26px;align-items:center}.purpose #figures{grid-column:1/-1}}
 @media(max-width:760px){.reference-top .purpose{grid-template-columns:100%;gap:24px}}
 @media print{#film,.film-link{display:none}.reference-top .purpose{grid-template-columns:1fr 1fr}}
+
+/* CDR 2027 match simulation */
+html:has(#cdr2027:target){scroll-behavior:auto}
+#cdr2027{background:radial-gradient(ellipse at 75% 45%,#1a4756,#0b2232 72%);color:white;padding:40px 0}
+#cdr2027 .wrap{display:grid;grid-template-columns:minmax(0,1fr) clamp(248px,38svh,320px);gap:20px clamp(36px,6vw,88px);max-width:1090px}
+#cdr2027 .kicker,#cdr2027 a{color:var(--mint)}
+#cdr2027 h2{margin:10px 0 0;text-wrap:balance}
+#cdr2027 p{color:#dbe9ef;line-height:1.55}
+.robot-intro{align-self:end}
+.robot-film{grid-column:2;grid-row:1/3;align-self:center;text-align:center}
+.robot-film figcaption{color:#c3d6e1;margin-top:12px}
+.robot-film a{font-weight:600}
+.robot-player{display:block;position:relative;width:100%;aspect-ratio:9/16;overflow:hidden;border:0;border-radius:15px;background:#041424;box-shadow:0 0 0 1px #8ca9ba66,0 12px 30px #020e1859}
+.robot-player img{width:100%;height:100%;object-fit:cover}
+.robot-player span{position:absolute;bottom:1.5%;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:10px;white-space:nowrap;color:#08242a;background:var(--mint);padding:8px 20px;border-radius:30px;font-size:15px;line-height:1.25;box-shadow:0 3px 14px #0006}
+.robot-player:hover span,.robot-player:focus-visible span{background:white}
+.robot-cue{margin-top:20px;padding-left:16px;border-left:3px solid var(--mint)}
+.robot-cue strong{color:white}
+.robot-key{display:grid;grid-template-columns:1fr 1fr;gap:12px 18px;padding:0;margin:24px 0;list-style:none;font-size:15px}
+.robot-key li{display:flex;align-items:center;gap:10px}
+.robot-key svg{flex:none;width:24px;height:24px;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.robot-peaks{border-top:1px solid #ffffff38;padding-top:20px}
+.robot-peaks h3{margin:0 0 12px;color:#c3d6e1;font:600 12px/1.5 var(--mono);letter-spacing:1.35px;text-transform:uppercase}
+.robot-peaks dl{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.robot-peaks dl div{display:flex;flex-direction:column-reverse}
+.robot-peaks dt{color:#c3d6e1;font-size:15px}
+.robot-peaks dd{margin:0;color:var(--mint);font-size:clamp(22px,2.2vw,30px);font-weight:650;line-height:1.3;letter-spacing:-.03em}
+@media(max-width:780px){
+ #cdr2027{padding:30px 0}
+ #cdr2027 .wrap{grid-template-columns:100%;max-width:590px}
+ .robot-film{grid-area:auto;width:min(100%,clamp(236px,36svh,310px));justify-self:center}
+ .robot-peaks dd{font-size:clamp(17px,5vw,25px)}
+ .robot-peaks dt,.robot-key{font-size:14px}
+}
+@media(max-width:480px){#cdr2027 .kicker{letter-spacing:.8px;font-size:11px}.robot-key{grid-template-columns:100%;gap:8px}.robot-peaks dt{font-size:13px}.robot-peaks dl{gap:4px}}
+@media print{#cdr2027{background:white;color:var(--ink);padding:18px 0;break-inside:avoid}#cdr2027 .wrap{display:block}#cdr2027 :is(p,strong,h3,dd,dt){color:inherit}#cdr2027 h2{margin-bottom:12px}.robot-film,.robot-key{display:none}.robot-cue{margin-top:12px}}
 </style>
 </head>
 <body id="home">
@@ -1000,6 +1036,59 @@ THE SOFTWARE.</pre></div></details>
 <p>Cutaway and exploded views hide parts or move them apart to reveal the mechanism. Check manufacturing tolerances and performance under load on your build.</p></div></details>
 </div></section>
 
+<section class="section" id="cdr2027" aria-labelledby="robot-heading">
+<div class="wrap">
+<div class="robot-intro">
+<div class="kicker">08 &nbsp; Mars Attacks! · RM Next simulation</div>
+<h2 id="robot-heading">Our CDR 2027 robot in motion</h2>
+</div>
+<figure class="robot-film">
+<a class="robot-player" href="https://www.youtube.com/shorts/yguMRWowImQ" target="_blank" rel="noopener noreferrer" aria-label="Play the CDR 2027 robot simulation on YouTube, 15 seconds">
+<img src="media/cdr2027-robot.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Four swerve modules seen from below, with arrows showing the robot’s travel and rotation">
+<span><svg aria-hidden="true" width="14" height="16" viewBox="0 0 14 16"><path fill="currentColor" d="M1 1v14l12-7z"/></svg>Play · 15 s</span>
+</a>
+<figcaption>Pat92fr · <a href="https://www.youtube.com/shorts/yguMRWowImQ" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a></figcaption>
+</figure>
+<div>
+<p>We use four 64/16 modules on our robot for the 2027 French Robotics Cup. Watch from below as the wheels roll in parallel, then change angle and speed independently during a simulated match.</p>
+<p class="robot-cue"><strong>Pause at 0:04 during the U-turn.</strong> The chassis keeps moving as it turns. Each wheel follows a different arc, so M1 (top left) spins about twice as fast as M3 (bottom right).</p>
+<ul class="robot-key" aria-label="Video overlays">
+<li><svg aria-hidden="true" viewBox="0 0 24 24" stroke="#61caff"><path d="M2 19C14 19 10 5 20 5"/><circle cx="20" cy="5" r="2"/></svg>Robot path</li>
+<li><svg aria-hidden="true" viewBox="0 0 24 24" stroke="#ffda50"><path d="M4 20 20 4M9 4h11v11"/></svg>Travel direction and speed</li>
+<li><svg aria-hidden="true" viewBox="0 0 24 24" stroke="#ff71c4"><path d="M4 6v6h6M4 12a8 8 0 1 1 6 8"/></svg>Chassis rotation</li>
+<li><svg aria-hidden="true" viewBox="0 0 24 24" stroke="#58e0ba"><g transform="rotate(30 12 12)"><rect x="7" y="9" width="10" height="13" rx="2"/><path d="M12 14V2M9 5l3-3 3 3"/></g></svg>Wheel angle and speed (M1–M4)</li>
+</ul>
+<div class="robot-peaks">
+<h3>Peak speeds in this simulation</h3>
+<dl>
+<div><dt>Wheel speed</dt><dd>367 rpm</dd></div>
+<div><dt>Robot travel</dt><dd>0.69 m/s</dd></div>
+<div><dt>Robot rotation</dt><dd>149°/s</dd></div>
+</dl>
+</div>
+</div>
+</div>
+</section>
+<script>
+(()=>{
+ // A file opened locally cannot supply the HTTP referrer the embedded player needs.
+ if(!['http:','https:'].includes(location.protocol))return;
+ const poster=document.querySelector('#cdr2027 .robot-player');
+ poster.addEventListener('click',event=>{
+   if(event.button!==0||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+   event.preventDefault();
+   const player=document.createElement('iframe');
+   player.className='robot-player';
+   player.title='Differential Swerve Drive (CDR2027) Mars Attacks !';
+   player.referrerPolicy='strict-origin-when-cross-origin';
+   player.allow='autoplay; encrypted-media; picture-in-picture';
+   player.allowFullscreen=true;
+   player.src='https://www.youtube-nocookie.com/embed/yguMRWowImQ?autoplay=1&playsinline=1&rel=0';
+   poster.replaceWith(player);
+   player.focus({preventScroll:true});
+ });
+})();
+</script>
 </main>
 <footer class="foot"><div class="wrap inline"><span>Mars Attacks! &nbsp; / &nbsp; Module design by Pat92fr and Mike 118<br>Wheel design by Pat92fr</span><a href="#home">Back to top ↑</a></div></footer>
 <dialog id="assembly-sheet"><div class="bar inline"><b>Assembly sheet · 12 steps + 2 detail views</b><a href="assembly-sheet.png" target="_blank" rel="noopener">Open image ↗</a><a id="sauver" href="assembly-sheet.png" download="assembly-sheet.png">Save full-size PNG</a><button data-close>Close ×</button></div><img src="assembly-sheet.png" alt="Twelve steps from casting the tread to checking the 64/16 Swerve Module. Steps 6–8 show a dry fit and the wheel in the drive-side fork half. Pin the drive pinion to the tube first. Close the fork before fitting the idler."></dialog>

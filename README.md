@@ -127,6 +127,10 @@ Follow the build from the cast wheel to the assembled differential in [38 worksh
 | [![Side view of the two red crown gears, with the open end of the square aluminium tube visible in the gap.](docs/interactive/field-photos/gear-stack-thumb.jpg)](docs/interactive/field-photos/gear-stack.jpg) | [![Underside of the lower plate with the tread inside the red guide ring, two circular openings to the left and a crown gear below.](docs/interactive/field-photos/wheel-opening-thumb.jpg)](docs/interactive/field-photos/wheel-opening.jpg) |
 | The two crown gears sit one above the other in the black frame. The square aluminium tube is visible between them. | Viewed from the underside, the tread projects through the fork. The red guide ring sits in the black lower plate. |
 
+## Our CDR 2027 robot in motion
+
+[Watch our four 64/16 modules from below](https://pat92fr.github.io/CDR2027_Differential_Swerve_Drive/docs/interactive/index.html#cdr2027) during a simulated match for the 2027 French Robotics Cup. Pause at **0:04** to compare the wheels as the robot makes a U-turn. [Watch on YouTube · 15 s](https://www.youtube.com/shorts/yguMRWowImQ)
+
 ## Credits and terms of use
 
 > You are welcome to study this design, adapt it and use it in your own robot, including commercially. Please credit the authors.
